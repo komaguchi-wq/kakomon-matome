@@ -1,0 +1,8774 @@
+{
+ "v": 1,
+ "items": {
+  "shibumaku": {
+   "2026-2": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-shibumaku",
+     "local": "../kakomon-booklet4-shibumaku",
+     "file": "2026-2_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      6,
+      12,
+      12,
+      6
+     ],
+     "pages": 36,
+     "pads": 0,
+     "starts": [
+      1,
+      7,
+      19,
+      31
+     ],
+     "t": "4c460d2e9e",
+     "sig": "4c460d2e9e6ab6eeaa01fa3f422d284c4d05788a",
+     "kb": 34409
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "shibumaku/2026-2_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      2,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 2,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "7cdc17696e",
+     "sig": "7cdc17696e68ab669f752ddbc831d40441aaeef4",
+     "kb": 196
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "shibumaku/2026-2_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      9,
+      10,
+      9,
+      13
+     ],
+     "pages": 43,
+     "pads": 2,
+     "starts": [
+      1,
+      11,
+      21,
+      31
+     ],
+     "t": "a09062c359",
+     "sig": "a09062c35938b8b86c1671813dfc1d42c9b0c752",
+     "kb": 4699
+    }
+   },
+   "2026-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-shibumaku",
+     "local": "../kakomon-booklet4-shibumaku",
+     "file": "2026-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      6,
+      14,
+      12,
+      8
+     ],
+     "pages": 40,
+     "pads": 0,
+     "starts": [
+      1,
+      7,
+      21,
+      33
+     ],
+     "t": "472ca8b965",
+     "sig": "472ca8b9658a4f6ee9e3fcfd5df7daad4aff40de",
+     "kb": 35683
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "shibumaku/2026-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      2,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 2,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "f37138b8dd",
+     "sig": "f37138b8dd97a52d45e90266c402e2c9ac4b40a0",
+     "kb": 217
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "shibumaku/2026-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      11,
+      15,
+      10,
+      14
+     ],
+     "pages": 52,
+     "pads": 2,
+     "starts": [
+      1,
+      13,
+      29,
+      39
+     ],
+     "t": "7a6475e993",
+     "sig": "7a6475e993f61eb79582b66f1bbebf7f79cf8bd7",
+     "kb": 4917
+    }
+   },
+   "2025-2": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-shibumaku",
+     "local": "../kakomon-booklet4-shibumaku",
+     "file": "2025-2_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      6,
+      12,
+      12,
+      6
+     ],
+     "pages": 36,
+     "pads": 0,
+     "starts": [
+      1,
+      7,
+      19,
+      31
+     ],
+     "t": "2fe34a3719",
+     "sig": "2fe34a3719c73c98b59742035900c362925720f2",
+     "kb": 33046
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "shibumaku/2025-2_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      2,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 2,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "81c312e67f",
+     "sig": "81c312e67f36388ea9691f2f6b17373e24b50fa3",
+     "kb": 208
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "shibumaku/2025-2_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      8,
+      15,
+      8,
+      13
+     ],
+     "pages": 45,
+     "pads": 1,
+     "starts": [
+      1,
+      9,
+      25,
+      33
+     ],
+     "t": "9f2f57fe7b",
+     "sig": "9f2f57fe7b9bb8b0fae787d6611a28c6d7be7117",
+     "kb": 4685
+    }
+   },
+   "2025-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-shibumaku",
+     "local": "../kakomon-booklet4-shibumaku",
+     "file": "2025-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      6,
+      12,
+      12,
+      8
+     ],
+     "pages": 38,
+     "pads": 0,
+     "starts": [
+      1,
+      7,
+      19,
+      31
+     ],
+     "t": "eebac72f76",
+     "sig": "eebac72f76a7d6cf0eba58bf6f84a523fa866858",
+     "kb": 31705
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "shibumaku/2025-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      2,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 2,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "b01769fb26",
+     "sig": "b01769fb26db3c06f8ce9afa4249b6f695cdabc9",
+     "kb": 212
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "shibumaku/2025-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      8,
+      15,
+      10,
+      15
+     ],
+     "pages": 49,
+     "pads": 1,
+     "starts": [
+      1,
+      9,
+      25,
+      35
+     ],
+     "t": "9f6563d25b",
+     "sig": "9f6563d25b5dfcdae9c13c57574f75a034bf765a",
+     "kb": 4828
+    }
+   },
+   "2024-2": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-shibumaku",
+     "local": "../kakomon-booklet4-shibumaku",
+     "file": "2024-2_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      6,
+      12,
+      10,
+      6
+     ],
+     "pages": 34,
+     "pads": 0,
+     "starts": [
+      1,
+      7,
+      19,
+      29
+     ],
+     "t": "e1abec66fc",
+     "sig": "e1abec66fc5ffbca4880dab6c9f2345368551c47",
+     "kb": 34574
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "shibumaku/2024-2_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      2,
+      2,
+      1
+     ],
+     "pages": 7,
+     "pads": 1,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "712edea33b",
+     "sig": "712edea33b166035febf6eb5236f717079dbf855",
+     "kb": 208
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "shibumaku/2024-2_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      8,
+      15,
+      8,
+      14
+     ],
+     "pages": 46,
+     "pads": 1,
+     "starts": [
+      1,
+      9,
+      25,
+      33
+     ],
+     "t": "9566ecb7ed",
+     "sig": "9566ecb7ed1447362cec9fc5d1555db8664b553b",
+     "kb": 4931
+    }
+   },
+   "2024-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-shibumaku",
+     "local": "../kakomon-booklet4-shibumaku",
+     "file": "2024-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      6,
+      12,
+      14,
+      6
+     ],
+     "pages": 38,
+     "pads": 0,
+     "starts": [
+      1,
+      7,
+      19,
+      33
+     ],
+     "t": "8a2eb6ebe5",
+     "sig": "8a2eb6ebe58be1db7fbdb305b1c93a8862c6d4f5",
+     "kb": 30205
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "shibumaku/2024-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      2,
+      2,
+      1
+     ],
+     "pages": 7,
+     "pads": 1,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "4db4a41705",
+     "sig": "4db4a41705f45391ebf7fd6cecd93c1a2a84ea18",
+     "kb": 257
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "shibumaku/2024-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      9,
+      15,
+      10,
+      13
+     ],
+     "pages": 49,
+     "pads": 2,
+     "starts": [
+      1,
+      11,
+      27,
+      37
+     ],
+     "t": "a6e86d4231",
+     "sig": "a6e86d4231e46de9e8753e0fdb0726e4622371bb",
+     "kb": 4726
+    }
+   },
+   "2023-2": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-shibumaku",
+     "local": "../kakomon-booklet4-shibumaku",
+     "file": "2023-2_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      6,
+      12,
+      10,
+      4
+     ],
+     "pages": 32,
+     "pads": 0,
+     "starts": [
+      1,
+      7,
+      19,
+      29
+     ],
+     "t": "1660c85687",
+     "sig": "1660c85687bf90d255eb9ff88444f9f33057beec",
+     "kb": 27266
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "shibumaku/2023-2_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      2,
+      2,
+      1
+     ],
+     "pages": 7,
+     "pads": 1,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "e88d3b2e34",
+     "sig": "e88d3b2e34c8a288acd647860aeff82706d467fa",
+     "kb": 238
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "shibumaku/2023-2_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      13,
+      14,
+      10,
+      13
+     ],
+     "pages": 51,
+     "pads": 1,
+     "starts": [
+      1,
+      15,
+      29,
+      39
+     ],
+     "t": "f27bda2ea2",
+     "sig": "f27bda2ea270c00e7f542352c61a30d37ac94fc9",
+     "kb": 3473
+    }
+   },
+   "2023-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-shibumaku",
+     "local": "../kakomon-booklet4-shibumaku",
+     "file": "2023-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      6,
+      12,
+      12,
+      6
+     ],
+     "pages": 36,
+     "pads": 0,
+     "starts": [
+      1,
+      7,
+      19,
+      31
+     ],
+     "t": "f93c931c09",
+     "sig": "f93c931c099a37a99dba92208d1b818718c4c10e",
+     "kb": 32373
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "shibumaku/2023-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      2,
+      2,
+      1
+     ],
+     "pages": 7,
+     "pads": 1,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "64104f3ea9",
+     "sig": "64104f3ea96f8b4d87e201566f21b34ef3215d6e",
+     "kb": 212
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "shibumaku/2023-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      7,
+      14,
+      12,
+      14
+     ],
+     "pages": 48,
+     "pads": 1,
+     "starts": [
+      1,
+      9,
+      23,
+      35
+     ],
+     "t": "ec0f0a3e55",
+     "sig": "ec0f0a3e557c91dde0a2b97135ffd2b399b19005",
+     "kb": 4728
+    }
+   },
+   "2021-2": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-shibumaku",
+     "local": "../kakomon-booklet4-shibumaku",
+     "file": "2021-2_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      6,
+      8,
+      10,
+      6
+     ],
+     "pages": 30,
+     "pads": 0,
+     "starts": [
+      1,
+      7,
+      15,
+      25
+     ],
+     "t": "b311605bce",
+     "sig": "b311605bce4f1b928f9ed063d7b44900b63a0472",
+     "kb": 25955
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "shibumaku/2021-2_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      2,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 2,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "1843a3d887",
+     "sig": "1843a3d8879afde7ba9624e4e400b26a60a4a8c2",
+     "kb": 228
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "shibumaku/2021-2_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      11,
+      14,
+      12,
+      14
+     ],
+     "pages": 52,
+     "pads": 1,
+     "starts": [
+      1,
+      13,
+      27,
+      39
+     ],
+     "t": "38356ed3e6",
+     "sig": "38356ed3e6bad1bd360a289452c026886c0af4b4",
+     "kb": 4925
+    }
+   },
+   "2021-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-shibumaku",
+     "local": "../kakomon-booklet4-shibumaku",
+     "file": "2021-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      6,
+      8,
+      12,
+      6
+     ],
+     "pages": 32,
+     "pads": 0,
+     "starts": [
+      1,
+      7,
+      15,
+      27
+     ],
+     "t": "2ff144a032",
+     "sig": "2ff144a0327130ed50786716c7906d35a138b78d",
+     "kb": 25340
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "shibumaku/2021-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      2,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 2,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "665cf3251f",
+     "sig": "665cf3251f04dc805e85ad4d8025c7221b3f1a2d",
+     "kb": 230
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "shibumaku/2021-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      14,
+      13,
+      12,
+      13
+     ],
+     "pages": 53,
+     "pads": 1,
+     "starts": [
+      1,
+      15,
+      29,
+      41
+     ],
+     "t": "92795bd673",
+     "sig": "92795bd6733a04ab79f4b7ccab45847c4ab5b1c3",
+     "kb": 3785
+    }
+   },
+   "2020-2": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-shibumaku",
+     "local": "../kakomon-booklet4-shibumaku",
+     "file": "2020-2_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      6,
+      10,
+      10,
+      4
+     ],
+     "pages": 30,
+     "pads": 0,
+     "starts": [
+      1,
+      7,
+      17,
+      27
+     ],
+     "t": "bd42840c96",
+     "sig": "bd42840c9677b85cadb078269b0afc1b8270c2d5",
+     "kb": 27220
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "shibumaku/2020-2_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      2,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 2,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "8f0fa6d1f3",
+     "sig": "8f0fa6d1f342817813bec029ea0ace3ccae349bf",
+     "kb": 227
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "shibumaku/2020-2_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      10,
+      13,
+      9,
+      13
+     ],
+     "pages": 47,
+     "pads": 2,
+     "starts": [
+      1,
+      11,
+      25,
+      35
+     ],
+     "t": "dd0aa1dc62",
+     "sig": "dd0aa1dc625d5c3a1bb00ffcd80159a892268f80",
+     "kb": 3405
+    }
+   },
+   "2020-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-shibumaku",
+     "local": "../kakomon-booklet4-shibumaku",
+     "file": "2020-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      6,
+      12,
+      10,
+      6
+     ],
+     "pages": 34,
+     "pads": 0,
+     "starts": [
+      1,
+      7,
+      19,
+      29
+     ],
+     "t": "fa2156af34",
+     "sig": "fa2156af3467cb23c5b226e6ee6704a66d5be5a8",
+     "kb": 29732
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "shibumaku/2020-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      2,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 2,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "68e0e19b8a",
+     "sig": "68e0e19b8a1a3c2a549e95baed4b0e74b639d631",
+     "kb": 239
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "shibumaku/2020-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      13,
+      14,
+      9,
+      14
+     ],
+     "pages": 52,
+     "pads": 2,
+     "starts": [
+      1,
+      15,
+      29,
+      39
+     ],
+     "t": "96b5aaf381",
+     "sig": "96b5aaf3811a4510fda5ef4c64b89e5101a6fb3f",
+     "kb": 4898
+    }
+   },
+   "2019-2": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-shibumaku",
+     "local": "../kakomon-booklet4-shibumaku",
+     "file": "2019-2_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      8,
+      8,
+      10,
+      6
+     ],
+     "pages": 32,
+     "pads": 0,
+     "starts": [
+      1,
+      9,
+      17,
+      27
+     ],
+     "t": "61e1757630",
+     "sig": "61e1757630dcf1e0bdacfa68239b3223a77f7337",
+     "kb": 22372
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "shibumaku/2019-2_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      2,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 2,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "5cf42e5dfb",
+     "sig": "5cf42e5dfb8ddd86b78d61f9822a78801845dbda",
+     "kb": 222
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "shibumaku/2019-2_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      10,
+      13,
+      11,
+      13
+     ],
+     "pages": 49,
+     "pads": 2,
+     "starts": [
+      1,
+      11,
+      25,
+      37
+     ],
+     "t": "6320882e06",
+     "sig": "6320882e06eb689e8f7678494c48937a252aa54c",
+     "kb": 3366
+    }
+   },
+   "2019-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-shibumaku",
+     "local": "../kakomon-booklet4-shibumaku",
+     "file": "2019-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      6,
+      12,
+      14,
+      6
+     ],
+     "pages": 38,
+     "pads": 0,
+     "starts": [
+      1,
+      7,
+      19,
+      33
+     ],
+     "t": "18a5dba547",
+     "sig": "18a5dba54719dd1a5d39d72deff8af182240330d",
+     "kb": 28465
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "shibumaku/2019-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      2,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 2,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "9128300c29",
+     "sig": "9128300c296f7065e187de1248cab96208903881",
+     "kb": 229
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "shibumaku/2019-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      11,
+      14,
+      13,
+      12
+     ],
+     "pages": 52,
+     "pads": 2,
+     "starts": [
+      1,
+      13,
+      27,
+      41
+     ],
+     "t": "72c6d21aae",
+     "sig": "72c6d21aae86517cb92ac132512b15e847f755a4",
+     "kb": 4872
+    }
+   },
+   "2018-2": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-shibumaku",
+     "local": "../kakomon-booklet4-shibumaku",
+     "file": "2018-2_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      8,
+      10,
+      10,
+      6
+     ],
+     "pages": 34,
+     "pads": 0,
+     "starts": [
+      1,
+      9,
+      19,
+      29
+     ],
+     "t": "039c331f66",
+     "sig": "039c331f66223bf659a52c8613cf30ac0d9a3ed8",
+     "kb": 27574
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "shibumaku/2018-2_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      2,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 2,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "b792a52837",
+     "sig": "b792a52837dd79b2163408a4f8aaf90da792ee86",
+     "kb": 233
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "shibumaku/2018-2_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      12,
+      14,
+      10,
+      11
+     ],
+     "pages": 47,
+     "pads": 0,
+     "starts": [
+      1,
+      13,
+      27,
+      37
+     ],
+     "t": "b4354ec0ff",
+     "sig": "b4354ec0ffa18475d16b332924119779af43a7aa",
+     "kb": 3289
+    }
+   },
+   "2018-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-shibumaku",
+     "local": "../kakomon-booklet4-shibumaku",
+     "file": "2018-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      6,
+      14,
+      10,
+      6
+     ],
+     "pages": 36,
+     "pads": 0,
+     "starts": [
+      1,
+      7,
+      21,
+      31
+     ],
+     "t": "f047ca51ac",
+     "sig": "f047ca51ac547b3a18c0e3b9c2f13cbca4a74a9f",
+     "kb": 30276
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "shibumaku/2018-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      2,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 2,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "2f1d6068b3",
+     "sig": "2f1d6068b3abe107b5da0b4fc84ea1578322c45f",
+     "kb": 229
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "shibumaku/2018-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      9,
+      14,
+      9,
+      14
+     ],
+     "pages": 48,
+     "pads": 2,
+     "starts": [
+      1,
+      11,
+      25,
+      35
+     ],
+     "t": "c479c2e125",
+     "sig": "c479c2e125d63af0b35c59cead4d34f871ee86f2",
+     "kb": 4919
+    }
+   }
+  },
+  "sfc": {
+   "2026-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-sfc",
+     "local": "../kakomon-booklet4-sfc",
+     "file": "2026-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      4,
+      6,
+      4,
+      6
+     ],
+     "pages": 20,
+     "pads": 0,
+     "starts": [
+      1,
+      5,
+      11,
+      15
+     ],
+     "t": "cc4d32d9f3",
+     "sig": "cc4d32d9f3c172635ffd103e4a0377257cf9afc9",
+     "kb": 19180
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sfc/2026-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "1d1feca4cf",
+     "sig": "1d1feca4cfca66746d4bb201c7a3b079b8c38227",
+     "kb": 206
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sfc/2026-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      9,
+      15,
+      9,
+      32
+     ],
+     "pages": 68,
+     "pads": 3,
+     "starts": [
+      1,
+      11,
+      27,
+      37
+     ],
+     "t": "c1185413cd",
+     "sig": "c1185413cd88812505fbf85998e1a009c16ded83",
+     "kb": 5631
+    }
+   },
+   "2025-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-sfc",
+     "local": "../kakomon-booklet4-sfc",
+     "file": "2025-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      4,
+      6,
+      4,
+      8
+     ],
+     "pages": 22,
+     "pads": 0,
+     "starts": [
+      1,
+      5,
+      11,
+      15
+     ],
+     "t": "eb97dc130b",
+     "sig": "eb97dc130b662fb2a2d3fb155f8f94b13d3bfffc",
+     "kb": 21921
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sfc/2025-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "3547aa093e",
+     "sig": "3547aa093e99f533967bba671f66b4232d2a042a",
+     "kb": 206
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sfc/2025-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      10,
+      13,
+      9,
+      32
+     ],
+     "pages": 66,
+     "pads": 2,
+     "starts": [
+      1,
+      11,
+      25,
+      35
+     ],
+     "t": "81f187adaa",
+     "sig": "81f187adaa7edc6631ba459596c80702bfe4093f",
+     "kb": 5362
+    }
+   },
+   "2024-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-sfc",
+     "local": "../kakomon-booklet4-sfc",
+     "file": "2024-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      4,
+      6,
+      4,
+      6
+     ],
+     "pages": 20,
+     "pads": 0,
+     "starts": [
+      1,
+      5,
+      11,
+      15
+     ],
+     "t": "3352de310b",
+     "sig": "3352de310b0d637218accbbb62173a7eb27366c3",
+     "kb": 19374
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sfc/2024-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      2
+     ],
+     "pages": 8,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "79c5958853",
+     "sig": "79c59588536f8fec11df6c82350b722f1e6e32d6",
+     "kb": 208
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sfc/2024-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      9,
+      12,
+      8,
+      20
+     ],
+     "pages": 50,
+     "pads": 1,
+     "starts": [
+      1,
+      11,
+      23,
+      31
+     ],
+     "t": "123ee87388",
+     "sig": "123ee87388a28b41ee2181b6505712dc115dc475",
+     "kb": 4985
+    }
+   },
+   "2023-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-sfc",
+     "local": "../kakomon-booklet4-sfc",
+     "file": "2023-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      4,
+      6,
+      4,
+      6
+     ],
+     "pages": 20,
+     "pads": 0,
+     "starts": [
+      1,
+      5,
+      11,
+      15
+     ],
+     "t": "954ff079fb",
+     "sig": "954ff079fb34b84d05a2fbb683f82dd55214ba90",
+     "kb": 21890
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sfc/2023-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      2
+     ],
+     "pages": 8,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "88360b0548",
+     "sig": "88360b05485057f07af4631c6ec9a71bf70cd6d7",
+     "kb": 222
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sfc/2023-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      10,
+      14,
+      8,
+      21
+     ],
+     "pages": 53,
+     "pads": 0,
+     "starts": [
+      1,
+      11,
+      25,
+      33
+     ],
+     "t": "3a5e9b2e13",
+     "sig": "3a5e9b2e13e9b4658da7ea5856a20950eae93932",
+     "kb": 5100
+    }
+   },
+   "2022-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-sfc",
+     "local": "../kakomon-booklet4-sfc",
+     "file": "2022-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      4,
+      6,
+      6,
+      6
+     ],
+     "pages": 22,
+     "pads": 0,
+     "starts": [
+      1,
+      5,
+      11,
+      17
+     ],
+     "t": "453a3efa30",
+     "sig": "453a3efa302b3425de9054c670f01e31de78904f",
+     "kb": 17316
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sfc/2022-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "04a9d0d8ea",
+     "sig": "04a9d0d8ea31aad4ca406f2406ac8d5cdbb22729",
+     "kb": 205
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sfc/2022-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      9,
+      17,
+      7,
+      22
+     ],
+     "pages": 58,
+     "pads": 3,
+     "starts": [
+      1,
+      11,
+      29,
+      37
+     ],
+     "t": "32ff5410b4",
+     "sig": "32ff5410b4612ffe0a1c657af163de452e601e06",
+     "kb": 5033
+    }
+   },
+   "2021-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-sfc",
+     "local": "../kakomon-booklet4-sfc",
+     "file": "2021-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      4,
+      6,
+      4,
+      8
+     ],
+     "pages": 22,
+     "pads": 0,
+     "starts": [
+      1,
+      5,
+      11,
+      15
+     ],
+     "t": "032a60b14f",
+     "sig": "032a60b14f93e8e7f73f8fa1e762967795eef624",
+     "kb": 19658
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sfc/2021-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "b4ca948c6e",
+     "sig": "b4ca948c6e46ea5b9a74e888ecff9164dbe4ccc7",
+     "kb": 206
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sfc/2021-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      10,
+      14,
+      9,
+      28
+     ],
+     "pages": 62,
+     "pads": 1,
+     "starts": [
+      1,
+      11,
+      25,
+      35
+     ],
+     "t": "07094cfbc1",
+     "sig": "07094cfbc10c124f77798de4c28db621df40de57",
+     "kb": 5275
+    }
+   },
+   "2020-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-sfc",
+     "local": "../kakomon-booklet4-sfc",
+     "file": "2020-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      4,
+      6,
+      4,
+      8
+     ],
+     "pages": 22,
+     "pads": 0,
+     "starts": [
+      1,
+      5,
+      11,
+      15
+     ],
+     "t": "27c27d817a",
+     "sig": "27c27d817a3efd986759137bc8986d1cc0c8fb11",
+     "kb": 21489
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sfc/2020-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "cc2e917f45",
+     "sig": "cc2e917f45a54c2e04b23f8a9903196164c0f5b2",
+     "kb": 208
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sfc/2020-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      10,
+      13,
+      9,
+      21
+     ],
+     "pages": 55,
+     "pads": 2,
+     "starts": [
+      1,
+      11,
+      25,
+      35
+     ],
+     "t": "db2d55409c",
+     "sig": "db2d55409c16a1ae87de46e9a7b676a604d92978",
+     "kb": 5066
+    }
+   },
+   "2019-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-sfc",
+     "local": "../kakomon-booklet4-sfc",
+     "file": "2019-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      4,
+      4,
+      4,
+      8
+     ],
+     "pages": 20,
+     "pads": 0,
+     "starts": [
+      1,
+      5,
+      9,
+      13
+     ],
+     "t": "b0123d39a1",
+     "sig": "b0123d39a1b596ef81869f28579bf7ca0d1142b7",
+     "kb": 22602
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sfc/2019-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "52f2a8ac07",
+     "sig": "52f2a8ac07efc56ed591ed5c505ca2dfea30babe",
+     "kb": 202
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sfc/2019-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      12,
+      17,
+      9,
+      17
+     ],
+     "pages": 57,
+     "pads": 2,
+     "starts": [
+      1,
+      13,
+      31,
+      41
+     ],
+     "t": "a91949ff1b",
+     "sig": "a91949ff1b4dc23a9f3f9f943782345cdda3b629",
+     "kb": 3663
+    }
+   },
+   "2018-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-sfc",
+     "local": "../kakomon-booklet4-sfc",
+     "file": "2018-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      4,
+      6,
+      4,
+      8
+     ],
+     "pages": 22,
+     "pads": 0,
+     "starts": [
+      1,
+      5,
+      11,
+      15
+     ],
+     "t": "bd598e7095",
+     "sig": "bd598e70951768bb213207bd28267dfe664e3c24",
+     "kb": 20068
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sfc/2018-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "fc2a22caa3",
+     "sig": "fc2a22caa38f8d550ee1f7cbffe32feca8d89039",
+     "kb": 212
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sfc/2018-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      13,
+      14,
+      9,
+      21
+     ],
+     "pages": 59,
+     "pads": 2,
+     "starts": [
+      1,
+      15,
+      29,
+      39
+     ],
+     "t": "3b26a046d9",
+     "sig": "3b26a046d9b95d67b766cbbdf88647e92725d400",
+     "kb": 4140
+    }
+   },
+   "2017-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-sfc",
+     "local": "../kakomon-booklet4-sfc",
+     "file": "2017-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      4,
+      6,
+      4,
+      6
+     ],
+     "pages": 20,
+     "pads": 0,
+     "starts": [
+      1,
+      5,
+      11,
+      15
+     ],
+     "t": "46a3064cae",
+     "sig": "46a3064cae82c87c413f2e047120d63fe63f77b9",
+     "kb": 22958
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sfc/2017-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      2
+     ],
+     "pages": 8,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "94e8d2c707",
+     "sig": "94e8d2c707922d74a62aed8b83380679f812fe24",
+     "kb": 216
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sfc/2017-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      11,
+      14,
+      9,
+      21
+     ],
+     "pages": 57,
+     "pads": 2,
+     "starts": [
+      1,
+      13,
+      27,
+      37
+     ],
+     "t": "68cb39a60c",
+     "sig": "68cb39a60c2615b9c3846584e95b03d5f8a1cac8",
+     "kb": 3678
+    }
+   },
+   "2015-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-sfc",
+     "local": "../kakomon-booklet4-sfc",
+     "file": "2015-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      4,
+      6,
+      4,
+      6
+     ],
+     "pages": 20,
+     "pads": 0,
+     "starts": [
+      1,
+      5,
+      11,
+      15
+     ],
+     "t": "5ef2c91b9d",
+     "sig": "5ef2c91b9d5efbec8b085ec55755175bbc1b814d",
+     "kb": 17734
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sfc/2015-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      2,
+      1,
+      2
+     ],
+     "pages": 8,
+     "pads": 2,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "526c874d7e",
+     "sig": "526c874d7e54319e4d8bd60d3363269da16bbd2a",
+     "kb": 218
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sfc/2015-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      14,
+      14,
+      8,
+      18
+     ],
+     "pages": 54,
+     "pads": 0,
+     "starts": [
+      1,
+      15,
+      29,
+      37
+     ],
+     "t": "c4ff57a3a2",
+     "sig": "c4ff57a3a2cba0e1de0bc1fc2939933b44208e4d",
+     "kb": 5118
+    }
+   },
+   "2014-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-sfc",
+     "local": "../kakomon-booklet4-sfc",
+     "file": "2014-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      4,
+      6,
+      4,
+      6
+     ],
+     "pages": 20,
+     "pads": 0,
+     "starts": [
+      1,
+      5,
+      11,
+      15
+     ],
+     "t": "3f6699582b",
+     "sig": "3f6699582be8b3942c1fab25ebc2191e5ab38555",
+     "kb": 20146
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sfc/2014-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      2,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 2,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "c990580f7d",
+     "sig": "c990580f7df2e2510fd66b05cbb3f76753610cb4",
+     "kb": 198
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sfc/2014-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      12,
+      16,
+      8,
+      18
+     ],
+     "pages": 54,
+     "pads": 0,
+     "starts": [
+      1,
+      13,
+      29,
+      37
+     ],
+     "t": "bf4504c5ea",
+     "sig": "bf4504c5ea5e8ecd191ef3ade9e2299fc5c0cf31",
+     "kb": 4942
+    }
+   },
+   "2013-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-sfc",
+     "local": "../kakomon-booklet4-sfc",
+     "file": "2013-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      4,
+      6,
+      6,
+      6
+     ],
+     "pages": 22,
+     "pads": 0,
+     "starts": [
+      1,
+      5,
+      11,
+      17
+     ],
+     "t": "878b072903",
+     "sig": "878b072903ccc8ae8bb05411654bc536b6779f8a",
+     "kb": 17087
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sfc/2013-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      2
+     ],
+     "pages": 8,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "a81afaeaac",
+     "sig": "a81afaeaac1537f0094e5c8974f32ad340fd0e32",
+     "kb": 233
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sfc/2013-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      11,
+      14,
+      9,
+      24
+     ],
+     "pages": 60,
+     "pads": 2,
+     "starts": [
+      1,
+      13,
+      27,
+      37
+     ],
+     "t": "6205ae1525",
+     "sig": "6205ae1525de5d74dd509504c788ce4f072d3445",
+     "kb": 5084
+    }
+   },
+   "2012-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-sfc",
+     "local": "../kakomon-booklet4-sfc",
+     "file": "2012-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "pages": 16,
+     "pads": 0,
+     "starts": [
+      1,
+      5,
+      9,
+      13
+     ],
+     "t": "4ea64e09af",
+     "sig": "4ea64e09af74e1b2955d702795bec0cdf927db41",
+     "kb": 13591
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sfc/2012-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "04d93526c3",
+     "sig": "04d93526c32f8f111c0bd318482ed518007710a0",
+     "kb": 205
+    }
+   },
+   "2011-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-sfc",
+     "local": "../kakomon-booklet4-sfc",
+     "file": "2011-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      4,
+      4,
+      4,
+      6
+     ],
+     "pages": 18,
+     "pads": 0,
+     "starts": [
+      1,
+      5,
+      9,
+      13
+     ],
+     "t": "dce85c42c4",
+     "sig": "dce85c42c4dd0ba103a191146834bb46b0a3f09a",
+     "kb": 18050
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sfc/2011-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "d56b3555c6",
+     "sig": "d56b3555c6611ab0cea72efa40cbd529df391801",
+     "kb": 210
+    }
+   },
+   "2010-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-sfc",
+     "local": "../kakomon-booklet4-sfc",
+     "file": "2010-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      4,
+      4,
+      4,
+      6
+     ],
+     "pages": 18,
+     "pads": 0,
+     "starts": [
+      1,
+      5,
+      9,
+      13
+     ],
+     "t": "04e3d2fde8",
+     "sig": "04e3d2fde8215b710c18ca90adf0e21db7193d99",
+     "kb": 15810
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sfc/2010-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "05061a1789",
+     "sig": "05061a178960f8b9d1465da4f2dc207574be9739",
+     "kb": 203
+    }
+   },
+   "2009-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-sfc",
+     "local": "../kakomon-booklet4-sfc",
+     "file": "2009-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      4,
+      4,
+      6,
+      6
+     ],
+     "pages": 20,
+     "pads": 0,
+     "starts": [
+      1,
+      5,
+      9,
+      15
+     ],
+     "t": "8671766fc0",
+     "sig": "8671766fc02077e65df7627d3b913a6767914b74",
+     "kb": 14973
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sfc/2009-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "c070571864",
+     "sig": "c070571864dec6f32b5c882925371cf925e9df04",
+     "kb": 201
+    }
+   },
+   "2008-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-sfc",
+     "local": "../kakomon-booklet4-sfc",
+     "file": "2008-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      4,
+      6,
+      6,
+      4
+     ],
+     "pages": 20,
+     "pads": 0,
+     "starts": [
+      1,
+      5,
+      11,
+      17
+     ],
+     "t": "17d25532af",
+     "sig": "17d25532afa7dfe8ad72eeb33607ee2b25cf34c0",
+     "kb": 15896
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sfc/2008-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      2
+     ],
+     "pages": 8,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "edbd625953",
+     "sig": "edbd62595385e7da58696423df571e030e6f67ae",
+     "kb": 214
+    }
+   },
+   "2007-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-sfc",
+     "local": "../kakomon-booklet4-sfc",
+     "file": "2007-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      4,
+      4,
+      4,
+      6
+     ],
+     "pages": 18,
+     "pads": 0,
+     "starts": [
+      1,
+      5,
+      9,
+      13
+     ],
+     "t": "798fbac4ec",
+     "sig": "798fbac4ec8839e20ce70796297b8723905a837f",
+     "kb": 19776
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sfc/2007-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "eb0662c72c",
+     "sig": "eb0662c72ceef3d9945ad8646002727e836797f1",
+     "kb": 201
+    }
+   },
+   "2006-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-sfc",
+     "local": "../kakomon-booklet4-sfc",
+     "file": "2006-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      4,
+      4,
+      6,
+      6
+     ],
+     "pages": 20,
+     "pads": 0,
+     "starts": [
+      1,
+      5,
+      9,
+      15
+     ],
+     "t": "d548f46e9d",
+     "sig": "d548f46e9df9711ef572049aeb3297487f72aa3a",
+     "kb": 16079
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sfc/2006-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "96eec77e9f",
+     "sig": "96eec77e9f4be136676c550a19521af260c32d2f",
+     "kb": 197
+    }
+   }
+  },
+  "keiochu": {
+   "2025-1": {
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "keiochu/2025-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "7ab27f3e32",
+     "sig": "7ab27f3e32e18a7cb3482d1e041d4c7421114972",
+     "kb": 200
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "keiochu/2025-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      12,
+      16,
+      12,
+      17
+     ],
+     "pages": 57,
+     "pads": 0,
+     "starts": [
+      1,
+      13,
+      29,
+      41
+     ],
+     "t": "9d45dc37c1",
+     "sig": "9d45dc37c11b8d10a14d10c20cffc984a2d01afc",
+     "kb": 4623
+    }
+   },
+   "2024-1": {
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "keiochu/2024-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      2,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 2,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "ec27dc7dd6",
+     "sig": "ec27dc7dd6d67c65f3a00421bc1cc8ec12d1f576",
+     "kb": 209
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "keiochu/2024-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      16,
+      15,
+      9,
+      21
+     ],
+     "pages": 63,
+     "pads": 2,
+     "starts": [
+      1,
+      17,
+      33,
+      43
+     ],
+     "t": "0987b13275",
+     "sig": "0987b1327543075849783b852eb1f6d6c3c3993e",
+     "kb": 4788
+    }
+   },
+   "2023-1": {
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "keiochu/2023-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "c27189bca6",
+     "sig": "c27189bca6fd7aa5600176c0ce59cac3be083d58",
+     "kb": 187
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "keiochu/2023-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      16,
+      12,
+      12,
+      17
+     ],
+     "pages": 57,
+     "pads": 0,
+     "starts": [
+      1,
+      17,
+      29,
+      41
+     ],
+     "t": "7612c96cf5",
+     "sig": "7612c96cf5ee79b4b323534ad333294ec7b8e58f",
+     "kb": 4668
+    }
+   },
+   "2022-1": {
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "keiochu/2022-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "59591afd64",
+     "sig": "59591afd6440e34b310e8a6076f8706e8dbc1a0d",
+     "kb": 201
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "keiochu/2022-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      13,
+      17,
+      8,
+      18
+     ],
+     "pages": 58,
+     "pads": 2,
+     "starts": [
+      1,
+      15,
+      33,
+      41
+     ],
+     "t": "4a915f3def",
+     "sig": "4a915f3defdb68ee2ba1c03be246b74174cfda3d",
+     "kb": 3165
+    }
+   },
+   "2021-1": {
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "keiochu/2021-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "e56e57ae47",
+     "sig": "e56e57ae476c81a72a8f2b1c5951da7fb8f6edad",
+     "kb": 207
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "keiochu/2021-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      14,
+      14,
+      10,
+      20
+     ],
+     "pages": 58,
+     "pads": 0,
+     "starts": [
+      1,
+      15,
+      29,
+      39
+     ],
+     "t": "353c54ad42",
+     "sig": "353c54ad42d3903ea00c5f10241ce6e6fef815ad",
+     "kb": 3391
+    }
+   },
+   "2020-1": {
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "keiochu/2020-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "e30465d581",
+     "sig": "e30465d581479cb47d71c0e2bf6aa86c035b0ca4",
+     "kb": 192
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "keiochu/2020-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika"
+     ],
+     "per": [
+      14,
+      11,
+      10
+     ],
+     "pages": 36,
+     "pads": 1,
+     "starts": [
+      1,
+      15,
+      27
+     ],
+     "t": "ddfe77311d",
+     "sig": "ddfe77311d572a191e31d3e91e9b555ca09bca04",
+     "kb": 1950
+    }
+   },
+   "2019-1": {
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "keiochu/2019-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      2,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 2,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "e075c3701b",
+     "sig": "e075c3701b9feb4a7be57a1661d7725cfd44be34",
+     "kb": 202
+    }
+   },
+   "2018-1": {
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "keiochu/2018-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "e79b557b87",
+     "sig": "e79b557b87aebdd2b9abaaaeed87b53f8acd4751",
+     "kb": 198
+    }
+   },
+   "2017-1": {
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "keiochu/2017-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "d2f03b2f90",
+     "sig": "d2f03b2f9008707395baca45f0284bd8ad8c47d3",
+     "kb": 206
+    }
+   },
+   "2016-1": {
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "keiochu/2016-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      2,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 2,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "283c6ef14f",
+     "sig": "283c6ef14f64a577c2f99dcb2279c8612352e94a",
+     "kb": 204
+    }
+   }
+  },
+  "hiroo": {
+   "2026-ms": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-hiroo",
+     "local": "../kakomon-booklet4-hiroo",
+     "file": "2026-ms_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      4,
+      12,
+      14,
+      4
+     ],
+     "pages": 34,
+     "pads": 0,
+     "starts": [
+      1,
+      5,
+      17,
+      31
+     ],
+     "t": "577bfe7f4b",
+     "sig": "577bfe7f4b1e374936c65f692a3e0dd8de754e19",
+     "kb": 29425
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "hiroo/2026-ms_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      2,
+      1
+     ],
+     "pages": 7,
+     "pads": 2,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "b271b1f2e1",
+     "sig": "b271b1f2e11ded60dd2d3096b5ea70c3599ddabb",
+     "kb": 199
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "hiroo/2026-ms_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      10,
+      9,
+      9,
+      8
+     ],
+     "pages": 38,
+     "pads": 2,
+     "starts": [
+      1,
+      11,
+      21,
+      31
+     ],
+     "t": "f822ecd1ad",
+     "sig": "f822ecd1ad3eb53c6d6541c0defb57dc05bc5757",
+     "kb": 2922
+    }
+   },
+   "2026-2": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-hiroo",
+     "local": "../kakomon-booklet4-hiroo",
+     "file": "2026-2_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      4,
+      12,
+      8,
+      6
+     ],
+     "pages": 30,
+     "pads": 0,
+     "starts": [
+      1,
+      5,
+      17,
+      25
+     ],
+     "t": "6f4b7ac7c4",
+     "sig": "6f4b7ac7c40bb153302667ac4f2b1f36ff8822b2",
+     "kb": 31557
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "hiroo/2026-2_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "0813c243ba",
+     "sig": "0813c243ba4d61066898fc4e08ec920a39c6cd0b",
+     "kb": 207
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "hiroo/2026-2_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      10,
+      11,
+      9,
+      17
+     ],
+     "pages": 49,
+     "pads": 2,
+     "starts": [
+      1,
+      11,
+      23,
+      33
+     ],
+     "t": "c323b80d02",
+     "sig": "c323b80d02c2196da44538301e3ff01dcaffb6d8",
+     "kb": 4899
+    }
+   },
+   "2026-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-hiroo",
+     "local": "../kakomon-booklet4-hiroo",
+     "file": "2026-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      4,
+      10,
+      8,
+      8
+     ],
+     "pages": 30,
+     "pads": 0,
+     "starts": [
+      1,
+      5,
+      15,
+      23
+     ],
+     "t": "d1e02b7ab1",
+     "sig": "d1e02b7ab11ac61bcd0e675b51d0904c682f9488",
+     "kb": 20167
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "hiroo/2026-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "cabd3ad2a5",
+     "sig": "cabd3ad2a5ed9c4db2f578d98c7b3043cb0f511d",
+     "kb": 212
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "hiroo/2026-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      9,
+      11,
+      9,
+      17
+     ],
+     "pages": 49,
+     "pads": 3,
+     "starts": [
+      1,
+      11,
+      23,
+      33
+     ],
+     "t": "f5d796189b",
+     "sig": "f5d796189bf06a64a47c340ff83459df6453eb9a",
+     "kb": 4761
+    }
+   },
+   "2025-ms": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-hiroo",
+     "local": "../kakomon-booklet4-hiroo",
+     "file": "2025-ms_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      4,
+      10,
+      12,
+      4
+     ],
+     "pages": 30,
+     "pads": 0,
+     "starts": [
+      1,
+      5,
+      15,
+      27
+     ],
+     "t": "699250193b",
+     "sig": "699250193b72c92c9a82c5df50605d146c19296b",
+     "kb": 27137
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "hiroo/2025-ms_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      2,
+      1
+     ],
+     "pages": 7,
+     "pads": 2,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "711ffe5ec9",
+     "sig": "711ffe5ec90e709b6004db33eb80c4e153e2b6fe",
+     "kb": 193
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "hiroo/2025-ms_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      8,
+      12,
+      10,
+      9
+     ],
+     "pages": 39,
+     "pads": 0,
+     "starts": [
+      1,
+      9,
+      21,
+      31
+     ],
+     "t": "5b34af9ce3",
+     "sig": "5b34af9ce38a3d53f5b0006d68a7b611784a4e0a",
+     "kb": 4347
+    }
+   },
+   "2025-2": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-hiroo",
+     "local": "../kakomon-booklet4-hiroo",
+     "file": "2025-2_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      6,
+      12,
+      8,
+      8
+     ],
+     "pages": 34,
+     "pads": 0,
+     "starts": [
+      1,
+      7,
+      19,
+      27
+     ],
+     "t": "92c8d84e34",
+     "sig": "92c8d84e34f60c9012a0914ab8b0562e97d7c9d8",
+     "kb": 31605
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "hiroo/2025-2_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "f5ad954544",
+     "sig": "f5ad954544a11dd4e958a4a4a310e756a8d8c420",
+     "kb": 205
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "hiroo/2025-2_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      11,
+      10,
+      10,
+      18
+     ],
+     "pages": 50,
+     "pads": 1,
+     "starts": [
+      1,
+      13,
+      23,
+      33
+     ],
+     "t": "67f0d188e3",
+     "sig": "67f0d188e3f43f2f2eaa0f0de33a2185812b26f1",
+     "kb": 4964
+    }
+   },
+   "2025-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-hiroo",
+     "local": "../kakomon-booklet4-hiroo",
+     "file": "2025-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      4,
+      12,
+      8,
+      8
+     ],
+     "pages": 32,
+     "pads": 0,
+     "starts": [
+      1,
+      5,
+      17,
+      25
+     ],
+     "t": "f630f78735",
+     "sig": "f630f7873514a880ca8c029a0d53493ab9aa485b",
+     "kb": 22643
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "hiroo/2025-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "a9b4a8657e",
+     "sig": "a9b4a8657eb54a8131251ce8e30b3e76f9cd8622",
+     "kb": 204
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "hiroo/2025-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      13,
+      10,
+      8,
+      19
+     ],
+     "pages": 51,
+     "pads": 1,
+     "starts": [
+      1,
+      15,
+      25,
+      33
+     ],
+     "t": "7f439af675",
+     "sig": "7f439af675f04e36d9178af3954a602fde5ce69b",
+     "kb": 4898
+    }
+   },
+   "2024-ms": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-hiroo",
+     "local": "../kakomon-booklet4-hiroo",
+     "file": "2024-ms_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      6,
+      12,
+      12,
+      4
+     ],
+     "pages": 34,
+     "pads": 0,
+     "starts": [
+      1,
+      7,
+      19,
+      31
+     ],
+     "t": "f0398bc4d2",
+     "sig": "f0398bc4d22222f2f657edb6a9baddee4eb148e1",
+     "kb": 29244
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "hiroo/2024-ms_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      2,
+      1
+     ],
+     "pages": 7,
+     "pads": 2,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "c3e27eae66",
+     "sig": "c3e27eae6694ab5a5536ddbab9e9b3cb299e5b69",
+     "kb": 187
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "hiroo/2024-ms_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      10,
+      12,
+      12,
+      9
+     ],
+     "pages": 43,
+     "pads": 0,
+     "starts": [
+      1,
+      11,
+      23,
+      35
+     ],
+     "t": "07e9e05d39",
+     "sig": "07e9e05d3994a0cdfbdc3f59baa55f8b6b28b799",
+     "kb": 2985
+    }
+   },
+   "2024-2": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-hiroo",
+     "local": "../kakomon-booklet4-hiroo",
+     "file": "2024-2_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      4,
+      14,
+      10,
+      6
+     ],
+     "pages": 34,
+     "pads": 0,
+     "starts": [
+      1,
+      5,
+      19,
+      29
+     ],
+     "t": "b60551f675",
+     "sig": "b60551f67546e35babb7583bc2cc81bd2f8bc774",
+     "kb": 35347
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "hiroo/2024-2_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "91d19726e3",
+     "sig": "91d19726e3c8b518166d7806143d8e8cce5bf08f",
+     "kb": 201
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "hiroo/2024-2_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      11,
+      10,
+      8,
+      16
+     ],
+     "pages": 46,
+     "pads": 1,
+     "starts": [
+      1,
+      13,
+      23,
+      31
+     ],
+     "t": "38ebf2e6b4",
+     "sig": "38ebf2e6b483086281a64ef58b039e8e8dc76193",
+     "kb": 3418
+    }
+   },
+   "2024-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-hiroo",
+     "local": "../kakomon-booklet4-hiroo",
+     "file": "2024-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      4,
+      14,
+      8,
+      6
+     ],
+     "pages": 32,
+     "pads": 0,
+     "starts": [
+      1,
+      5,
+      19,
+      27
+     ],
+     "t": "d107ede39b",
+     "sig": "d107ede39b5fec75b04f1c9427e4beb7bd87a5c8",
+     "kb": 25416
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "hiroo/2024-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "db892c9ae7",
+     "sig": "db892c9ae7fc35b097d69e8aa8354ccbc4e453f6",
+     "kb": 196
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "hiroo/2024-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      12,
+      10,
+      8,
+      17
+     ],
+     "pages": 47,
+     "pads": 0,
+     "starts": [
+      1,
+      13,
+      23,
+      31
+     ],
+     "t": "17a270fb4c",
+     "sig": "17a270fb4c6b5a3a354b3fef3ddd06e084237765",
+     "kb": 4699
+    }
+   },
+   "2023-ms": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-hiroo",
+     "local": "../kakomon-booklet4-hiroo",
+     "file": "2023-ms_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      6,
+      12,
+      12,
+      4
+     ],
+     "pages": 34,
+     "pads": 0,
+     "starts": [
+      1,
+      7,
+      19,
+      31
+     ],
+     "t": "22d2420d4a",
+     "sig": "22d2420d4a025f41e2a213451c9f6ef77511f32a",
+     "kb": 28884
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "hiroo/2023-ms_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "e71f9cfa62",
+     "sig": "e71f9cfa62c6d26b9007c2caf7ac6fc87ddbea42",
+     "kb": 190
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "hiroo/2023-ms_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      10,
+      12,
+      12,
+      13
+     ],
+     "pages": 47,
+     "pads": 0,
+     "starts": [
+      1,
+      11,
+      23,
+      35
+     ],
+     "t": "94125b5032",
+     "sig": "94125b50323d496dea1b95e7470337c817b248c5",
+     "kb": 3227
+    }
+   },
+   "2023-2": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-hiroo",
+     "local": "../kakomon-booklet4-hiroo",
+     "file": "2023-2_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      4,
+      14,
+      10,
+      8
+     ],
+     "pages": 36,
+     "pads": 0,
+     "starts": [
+      1,
+      5,
+      19,
+      29
+     ],
+     "t": "2bd3693657",
+     "sig": "2bd36936574d99377efddc2f14e9a9432aa4b72c",
+     "kb": 32327
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "hiroo/2023-2_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "3abb2ce9fb",
+     "sig": "3abb2ce9fb58b3e8f24b63c5eefcc1329ae93947",
+     "kb": 197
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "hiroo/2023-2_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      11,
+      11,
+      11,
+      18
+     ],
+     "pages": 54,
+     "pads": 3,
+     "starts": [
+      1,
+      13,
+      25,
+      37
+     ],
+     "t": "c0008d5469",
+     "sig": "c0008d5469baac508563baf0f912893bff814a56",
+     "kb": 4925
+    }
+   },
+   "2023-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-hiroo",
+     "local": "../kakomon-booklet4-hiroo",
+     "file": "2023-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      4,
+      12,
+      8,
+      8
+     ],
+     "pages": 32,
+     "pads": 0,
+     "starts": [
+      1,
+      5,
+      17,
+      25
+     ],
+     "t": "76fb290415",
+     "sig": "76fb290415e72eeb228285484dd50a23b520f551",
+     "kb": 20723
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "hiroo/2023-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "7f24db7550",
+     "sig": "7f24db75505dfd56f2fdedde7a5b59a3dbd6d471",
+     "kb": 208
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "hiroo/2023-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      12,
+      12,
+      9,
+      16
+     ],
+     "pages": 50,
+     "pads": 1,
+     "starts": [
+      1,
+      13,
+      25,
+      35
+     ],
+     "t": "3bc894dbf0",
+     "sig": "3bc894dbf092f0d0cc15878bdd506c3048a295ed",
+     "kb": 4983
+    }
+   },
+   "2022-ms": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-hiroo",
+     "local": "../kakomon-booklet4-hiroo",
+     "file": "2022-ms_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      6,
+      10,
+      12,
+      4
+     ],
+     "pages": 32,
+     "pads": 0,
+     "starts": [
+      1,
+      7,
+      17,
+      29
+     ],
+     "t": "f99d98e9cc",
+     "sig": "f99d98e9ccee48f999df7e233ceae85be6f92012",
+     "kb": 24866
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "hiroo/2022-ms_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "3f333f66ee",
+     "sig": "3f333f66eefe31350476ff9fd17937e53f05b748",
+     "kb": 205
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "hiroo/2022-ms_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      8,
+      11,
+      13,
+      12
+     ],
+     "pages": 46,
+     "pads": 2,
+     "starts": [
+      1,
+      9,
+      21,
+      35
+     ],
+     "t": "ef4fedf72f",
+     "sig": "ef4fedf72f049eb73ad4ded9fb7ddda46d79d2e1",
+     "kb": 3129
+    }
+   },
+   "2022-2": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-hiroo",
+     "local": "../kakomon-booklet4-hiroo",
+     "file": "2022-2_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      6,
+      12,
+      10,
+      8
+     ],
+     "pages": 36,
+     "pads": 0,
+     "starts": [
+      1,
+      7,
+      19,
+      29
+     ],
+     "t": "d0ddae1d24",
+     "sig": "d0ddae1d245f92a6ec1d1b7d36f502f61a87faef",
+     "kb": 30613
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "hiroo/2022-2_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "9abed15d12",
+     "sig": "9abed15d128a3c4ea58991626edea48e63b7119f",
+     "kb": 200
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "hiroo/2022-2_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      14,
+      12,
+      11,
+      16
+     ],
+     "pages": 54,
+     "pads": 1,
+     "starts": [
+      1,
+      15,
+      27,
+      39
+     ],
+     "t": "2440a17c4d",
+     "sig": "2440a17c4de239de291914fa361fbc0684c30ad5",
+     "kb": 5019
+    }
+   },
+   "2022-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-hiroo",
+     "local": "../kakomon-booklet4-hiroo",
+     "file": "2022-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      4,
+      12,
+      10,
+      6
+     ],
+     "pages": 32,
+     "pads": 0,
+     "starts": [
+      1,
+      5,
+      17,
+      27
+     ],
+     "t": "9ed7e8a711",
+     "sig": "9ed7e8a711d9bfa5859819bbaa11474f4106e0e4",
+     "kb": 20707
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "hiroo/2022-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "898b7ae703",
+     "sig": "898b7ae7036ccaaef5c96af51ac43eef1463821b",
+     "kb": 208
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "hiroo/2022-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      11,
+      11,
+      9,
+      18
+     ],
+     "pages": 52,
+     "pads": 3,
+     "starts": [
+      1,
+      13,
+      25,
+      35
+     ],
+     "t": "75a9b0f208",
+     "sig": "75a9b0f2082d9b1c59803f7905438e59eb361a1c",
+     "kb": 4839
+    }
+   },
+   "2021-ms": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-hiroo",
+     "local": "../kakomon-booklet4-hiroo",
+     "file": "2021-ms_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      6,
+      12,
+      16,
+      4
+     ],
+     "pages": 38,
+     "pads": 0,
+     "starts": [
+      1,
+      7,
+      19,
+      35
+     ],
+     "t": "cbd8eedffd",
+     "sig": "cbd8eedffdc9f0288fd66493cdbd4694f65b0d68",
+     "kb": 37040
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "hiroo/2021-ms_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "c9b1c6687b",
+     "sig": "c9b1c6687b243f885113b1fa67ff5e593817da63",
+     "kb": 197
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "hiroo/2021-ms_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      9,
+      11,
+      14,
+      11
+     ],
+     "pages": 47,
+     "pads": 2,
+     "starts": [
+      1,
+      11,
+      23,
+      37
+     ],
+     "t": "44dc490bb3",
+     "sig": "44dc490bb3b5e837fa5b8258417a28deade32053",
+     "kb": 3316
+    }
+   },
+   "2021-2": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-hiroo",
+     "local": "../kakomon-booklet4-hiroo",
+     "file": "2021-2_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      4,
+      12,
+      8,
+      6
+     ],
+     "pages": 30,
+     "pads": 0,
+     "starts": [
+      1,
+      5,
+      17,
+      25
+     ],
+     "t": "cbf9a4626c",
+     "sig": "cbf9a4626c3368da1e13d5eeff20fc7fe2188ed7",
+     "kb": 26682
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "hiroo/2021-2_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "b07b3ec5b2",
+     "sig": "b07b3ec5b25e158229ed7eb6c4721e211ddee0a5",
+     "kb": 183
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "hiroo/2021-2_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      12,
+      12,
+      10,
+      14
+     ],
+     "pages": 48,
+     "pads": 0,
+     "starts": [
+      1,
+      13,
+      25,
+      35
+     ],
+     "t": "59019be686",
+     "sig": "59019be686fd7c1c92fe15209a169daeee1fb69c",
+     "kb": 4918
+    }
+   },
+   "2021-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-hiroo",
+     "local": "../kakomon-booklet4-hiroo",
+     "file": "2021-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      6,
+      10,
+      10,
+      6
+     ],
+     "pages": 32,
+     "pads": 0,
+     "starts": [
+      1,
+      7,
+      17,
+      27
+     ],
+     "t": "854e96191e",
+     "sig": "854e96191ee8149260044f55054ce7d2cb3126e8",
+     "kb": 23981
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "hiroo/2021-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "a979d18fe3",
+     "sig": "a979d18fe3352ea8f409ad2a632fe2d983802624",
+     "kb": 196
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "hiroo/2021-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      12,
+      12,
+      10,
+      17
+     ],
+     "pages": 51,
+     "pads": 0,
+     "starts": [
+      1,
+      13,
+      25,
+      35
+     ],
+     "t": "3bc0bfc835",
+     "sig": "3bc0bfc83578d1172771c221bcca8683aacddbfd",
+     "kb": 4950
+    }
+   }
+  },
+  "koishikawa": {
+   "2026-3": {
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "koishikawa/2026-3_kaito.pdf",
+     "subs": [
+      "sansu",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      2
+     ],
+     "pages": 4,
+     "pads": 1,
+     "starts": [
+      1,
+      3
+     ],
+     "t": "bb03bc2a52",
+     "sig": "bb03bc2a520eba495d99f846b58312d536876146",
+     "kb": 148
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "koishikawa/2026-3_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "kokugo"
+     ],
+     "per": [
+      11,
+      20
+     ],
+     "pages": 32,
+     "pads": 1,
+     "starts": [
+      1,
+      13
+     ],
+     "t": "9a2c03fa44",
+     "sig": "9a2c03fa4432917ceb592d2b6a3deb51139cd34f",
+     "kb": 3879
+    }
+   },
+   "2026-2": {
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "koishikawa/2026-2_kaito.pdf",
+     "subs": [
+      "sansu",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      2
+     ],
+     "pages": 4,
+     "pads": 1,
+     "starts": [
+      1,
+      3
+     ],
+     "t": "588cc1527c",
+     "sig": "588cc1527cc0f03a70c58b20a8624febe3d6b40b",
+     "kb": 142
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "koishikawa/2026-2_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "kokugo"
+     ],
+     "per": [
+      12,
+      18
+     ],
+     "pages": 30,
+     "pads": 0,
+     "starts": [
+      1,
+      13
+     ],
+     "t": "a6ef9466e3",
+     "sig": "a6ef9466e30f7f58ed088b102addf45c8fe82b0a",
+     "kb": 3735
+    }
+   },
+   "2026-1": {
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "koishikawa/2026-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      2
+     ],
+     "pages": 8,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "e135831005",
+     "sig": "e135831005ce457543b49a2c11abb1291ec6c5ac",
+     "kb": 213
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "koishikawa/2026-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      13,
+      11,
+      8,
+      19
+     ],
+     "pages": 53,
+     "pads": 2,
+     "starts": [
+      1,
+      15,
+      27,
+      35
+     ],
+     "t": "af2107f531",
+     "sig": "af2107f531d56020307df0032311df827f8cf5e2",
+     "kb": 5017
+    }
+   },
+   "2025-3": {
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "koishikawa/2025-3_kaito.pdf",
+     "subs": [
+      "sansu",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      2
+     ],
+     "pages": 4,
+     "pads": 1,
+     "starts": [
+      1,
+      3
+     ],
+     "t": "9aaf3a9992",
+     "sig": "9aaf3a999213fc0763642804db4fa854cbc02d24",
+     "kb": 155
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "koishikawa/2025-3_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "kokugo"
+     ],
+     "per": [
+      13,
+      21
+     ],
+     "pages": 35,
+     "pads": 1,
+     "starts": [
+      1,
+      15
+     ],
+     "t": "5b572cae66",
+     "sig": "5b572cae66bd160aa6f5e20bf02df7c56ace318b",
+     "kb": 3886
+    }
+   },
+   "2025-2": {
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "koishikawa/2025-2_kaito.pdf",
+     "subs": [
+      "sansu",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1
+     ],
+     "pages": 3,
+     "pads": 1,
+     "starts": [
+      1,
+      3
+     ],
+     "t": "6b945ea390",
+     "sig": "6b945ea3907bb2b9623ab626a176c4307d14316c",
+     "kb": 150
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "koishikawa/2025-2_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "kokugo"
+     ],
+     "per": [
+      12,
+      19
+     ],
+     "pages": 31,
+     "pads": 0,
+     "starts": [
+      1,
+      13
+     ],
+     "t": "f65fa8de39",
+     "sig": "f65fa8de39a81f9f9fad01ebdd4ec530fac706c4",
+     "kb": 3827
+    }
+   },
+   "2025-1": {
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "koishikawa/2025-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "c4ad131478",
+     "sig": "c4ad13147814e6dce594fa16e5d2b4a8bb334a56",
+     "kb": 227
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "koishikawa/2025-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      13,
+      12,
+      7,
+      19
+     ],
+     "pages": 53,
+     "pads": 2,
+     "starts": [
+      1,
+      15,
+      27,
+      35
+     ],
+     "t": "7f2d734631",
+     "sig": "7f2d73463119dbdd26f1d47af7d2bc01c0b1f280",
+     "kb": 5280
+    }
+   },
+   "2024-3": {
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "koishikawa/2024-3_kaito.pdf",
+     "subs": [
+      "sansu",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1
+     ],
+     "pages": 3,
+     "pads": 1,
+     "starts": [
+      1,
+      3
+     ],
+     "t": "f9f8633a85",
+     "sig": "f9f8633a8551904f535c16034d91dd796f22eea6",
+     "kb": 150
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "koishikawa/2024-3_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "kokugo"
+     ],
+     "per": [
+      12,
+      19
+     ],
+     "pages": 31,
+     "pads": 0,
+     "starts": [
+      1,
+      13
+     ],
+     "t": "6613a8b665",
+     "sig": "6613a8b665465ded242ab4b214c82398b1a736fa",
+     "kb": 3890
+    }
+   },
+   "2024-2": {
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "koishikawa/2024-2_kaito.pdf",
+     "subs": [
+      "sansu",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      2
+     ],
+     "pages": 4,
+     "pads": 1,
+     "starts": [
+      1,
+      3
+     ],
+     "t": "7e86aa3503",
+     "sig": "7e86aa350361bfbb8655876fd3b7e236092903bf",
+     "kb": 150
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "koishikawa/2024-2_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "kokugo"
+     ],
+     "per": [
+      11,
+      19
+     ],
+     "pages": 31,
+     "pads": 1,
+     "starts": [
+      1,
+      13
+     ],
+     "t": "a0d9dd5d7e",
+     "sig": "a0d9dd5d7e8ed5a368997f175eb6daacff96d287",
+     "kb": 3853
+    }
+   },
+   "2024-1": {
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "koishikawa/2024-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "34e4d1b2a5",
+     "sig": "34e4d1b2a555de332465842b3531f1e2d039658e",
+     "kb": 231
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "koishikawa/2024-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      14,
+      12,
+      7,
+      19
+     ],
+     "pages": 53,
+     "pads": 1,
+     "starts": [
+      1,
+      15,
+      27,
+      35
+     ],
+     "t": "8244e4fa76",
+     "sig": "8244e4fa76def9097cb200c857084021efbaab8b",
+     "kb": 5178
+    }
+   },
+   "2023-3": {
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "koishikawa/2023-3_kaito.pdf",
+     "subs": [
+      "sansu",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1
+     ],
+     "pages": 3,
+     "pads": 1,
+     "starts": [
+      1,
+      3
+     ],
+     "t": "5c29ddcf02",
+     "sig": "5c29ddcf02e9f391448c6bb39e797dece478952b",
+     "kb": 165
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "koishikawa/2023-3_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "kokugo"
+     ],
+     "per": [
+      12,
+      13
+     ],
+     "pages": 25,
+     "pads": 0,
+     "starts": [
+      1,
+      13
+     ],
+     "t": "8b729ea36e",
+     "sig": "8b729ea36e1139d983b635252f2f738250e2b99a",
+     "kb": 2890
+    }
+   },
+   "2023-2": {
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "koishikawa/2023-2_kaito.pdf",
+     "subs": [
+      "sansu",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      2
+     ],
+     "pages": 4,
+     "pads": 1,
+     "starts": [
+      1,
+      3
+     ],
+     "t": "f9fa4ae1f5",
+     "sig": "f9fa4ae1f584604c0121ed4eb034eeccca347a07",
+     "kb": 145
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "koishikawa/2023-2_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "kokugo"
+     ],
+     "per": [
+      10,
+      12
+     ],
+     "pages": 22,
+     "pads": 0,
+     "starts": [
+      1,
+      11
+     ],
+     "t": "c22f2f274c",
+     "sig": "c22f2f274cc749c165eb5bbbb832ff62e44fa1c4",
+     "kb": 2749
+    }
+   },
+   "2023-1": {
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "koishikawa/2023-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      2
+     ],
+     "pages": 8,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "70f390ed9f",
+     "sig": "70f390ed9f05aa1e80c792f5da02879aadc09fbe",
+     "kb": 221
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "koishikawa/2023-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      12,
+      11,
+      8,
+      13
+     ],
+     "pages": 45,
+     "pads": 1,
+     "starts": [
+      1,
+      13,
+      25,
+      33
+     ],
+     "t": "c504138941",
+     "sig": "c5041389413c42119b134b8d7ba774a34e969d61",
+     "kb": 3975
+    }
+   }
+  },
+  "ichikawa": {
+   "2026-2": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-ichikawa",
+     "local": "../kakomon-booklet4-ichikawa",
+     "file": "2026-2_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      8,
+      14,
+      12,
+      8
+     ],
+     "pages": 42,
+     "pads": 0,
+     "starts": [
+      1,
+      9,
+      23,
+      35
+     ],
+     "t": "725b173e14",
+     "sig": "725b173e14ad7cb2ff755c2cf91115644c157b67",
+     "kb": 30231
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "ichikawa/2026-2_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "85be46d5ec",
+     "sig": "85be46d5ec7150dfe8e86142edfdfac49cf3836c",
+     "kb": 196
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "ichikawa/2026-2_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      11,
+      13,
+      10,
+      14
+     ],
+     "pages": 50,
+     "pads": 2,
+     "starts": [
+      1,
+      13,
+      27,
+      37
+     ],
+     "t": "99b38b8577",
+     "sig": "99b38b8577793af1ea124dfb9e9c9e4cd6557d58",
+     "kb": 3433
+    }
+   },
+   "2026-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-ichikawa",
+     "local": "../kakomon-booklet4-ichikawa",
+     "file": "2026-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      8,
+      12,
+      10,
+      8
+     ],
+     "pages": 38,
+     "pads": 0,
+     "starts": [
+      1,
+      9,
+      21,
+      31
+     ],
+     "t": "3f57f902eb",
+     "sig": "3f57f902eb9201fdb47dea18380ee24512084504",
+     "kb": 21142
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "ichikawa/2026-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      2,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 2,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "bc66b3aa28",
+     "sig": "bc66b3aa28966651269fa904aae4cc1951b2de05",
+     "kb": 216
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "ichikawa/2026-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      14,
+      13,
+      10,
+      18
+     ],
+     "pages": 56,
+     "pads": 1,
+     "starts": [
+      1,
+      15,
+      29,
+      39
+     ],
+     "t": "24375ae4a8",
+     "sig": "24375ae4a8591f1b7a9a0610ad77598ca75573bc",
+     "kb": 4908
+    }
+   },
+   "2025-2": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-ichikawa",
+     "local": "../kakomon-booklet4-ichikawa",
+     "file": "2025-2_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      8,
+      18,
+      10,
+      8
+     ],
+     "pages": 44,
+     "pads": 0,
+     "starts": [
+      1,
+      9,
+      27,
+      37
+     ],
+     "t": "f4322c18e8",
+     "sig": "f4322c18e8ff6e1a7f4f55a6211009416b5aa7f4",
+     "kb": 50342
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "ichikawa/2025-2_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "560a5006b5",
+     "sig": "560a5006b563e16c705459880e12a81eb678ae7e",
+     "kb": 191
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "ichikawa/2025-2_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      12,
+      11,
+      10,
+      15
+     ],
+     "pages": 49,
+     "pads": 1,
+     "starts": [
+      1,
+      13,
+      25,
+      35
+     ],
+     "t": "d029219e43",
+     "sig": "d029219e4305f4bbb7eda9741fd0930044f10487",
+     "kb": 4754
+    }
+   },
+   "2025-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-ichikawa",
+     "local": "../kakomon-booklet4-ichikawa",
+     "file": "2025-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      8,
+      12,
+      10,
+      6
+     ],
+     "pages": 36,
+     "pads": 0,
+     "starts": [
+      1,
+      9,
+      21,
+      31
+     ],
+     "t": "761bb813f4",
+     "sig": "761bb813f4c90b0725e85dc5678fe0b70b08a85c",
+     "kb": 18735
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "ichikawa/2025-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      2,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 2,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "81d61ddcca",
+     "sig": "81d61ddccaaea20187d5f3fc7f2602cdaa39e117",
+     "kb": 209
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "ichikawa/2025-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      11,
+      11,
+      10,
+      13
+     ],
+     "pages": 47,
+     "pads": 2,
+     "starts": [
+      1,
+      13,
+      25,
+      35
+     ],
+     "t": "6f7e596184",
+     "sig": "6f7e596184629d88f9f013fae39b90fc1c5a8930",
+     "kb": 3234
+    }
+   },
+   "2024-2": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-ichikawa",
+     "local": "../kakomon-booklet4-ichikawa",
+     "file": "2024-2_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      8,
+      14,
+      12,
+      10
+     ],
+     "pages": 44,
+     "pads": 0,
+     "starts": [
+      1,
+      9,
+      23,
+      35
+     ],
+     "t": "76a6f3dad3",
+     "sig": "76a6f3dad3a975cd0085fa70675a50664caaff1e",
+     "kb": 36074
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "ichikawa/2024-2_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "5e7eeee46b",
+     "sig": "5e7eeee46becafe0589f100773cf0ebcc5a663ff",
+     "kb": 191
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "ichikawa/2024-2_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      11,
+      12,
+      9,
+      15
+     ],
+     "pages": 49,
+     "pads": 2,
+     "starts": [
+      1,
+      13,
+      25,
+      35
+     ],
+     "t": "d20d9492de",
+     "sig": "d20d9492de7086cab50fb03a66339749ee9b8fed",
+     "kb": 3357
+    }
+   },
+   "2024-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-ichikawa",
+     "local": "../kakomon-booklet4-ichikawa",
+     "file": "2024-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      8,
+      12,
+      10,
+      8
+     ],
+     "pages": 38,
+     "pads": 0,
+     "starts": [
+      1,
+      9,
+      21,
+      31
+     ],
+     "t": "5d4e769855",
+     "sig": "5d4e7698559957b200abc8bd57616b28a0b12170",
+     "kb": 22410
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "ichikawa/2024-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "df7ced7f59",
+     "sig": "df7ced7f594481432a673cbae51fc1054c864cc9",
+     "kb": 207
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "ichikawa/2024-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      12,
+      10,
+      12,
+      14
+     ],
+     "pages": 48,
+     "pads": 0,
+     "starts": [
+      1,
+      13,
+      23,
+      35
+     ],
+     "t": "68f1371564",
+     "sig": "68f1371564d25cbeef8e0ff634dbb745565a7772",
+     "kb": 3445
+    }
+   },
+   "2023-2": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-ichikawa",
+     "local": "../kakomon-booklet4-ichikawa",
+     "file": "2023-2_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      8,
+      14,
+      8,
+      8
+     ],
+     "pages": 38,
+     "pads": 0,
+     "starts": [
+      1,
+      9,
+      23,
+      31
+     ],
+     "t": "424d7bb68f",
+     "sig": "424d7bb68f74b4993ee007642618e59df4d46921",
+     "kb": 28373
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "ichikawa/2023-2_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "b5356b0a1e",
+     "sig": "b5356b0a1e1e1267acee3a543dfe6de914a5d7bf",
+     "kb": 204
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "ichikawa/2023-2_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      11,
+      12,
+      9,
+      14
+     ],
+     "pages": 48,
+     "pads": 2,
+     "starts": [
+      1,
+      13,
+      25,
+      35
+     ],
+     "t": "0d99c1ef7b",
+     "sig": "0d99c1ef7bfdf0ae82ba5057998cd0e888d427aa",
+     "kb": 3262
+    }
+   },
+   "2023-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-ichikawa",
+     "local": "../kakomon-booklet4-ichikawa",
+     "file": "2023-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      8,
+      12,
+      10,
+      8
+     ],
+     "pages": 38,
+     "pads": 0,
+     "starts": [
+      1,
+      9,
+      21,
+      31
+     ],
+     "t": "221f0dc7ed",
+     "sig": "221f0dc7ed76a11f7ee26007d5e0493a0c1753c2",
+     "kb": 15563
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "ichikawa/2023-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "a3f636417b",
+     "sig": "a3f636417bf486854246eb44d74b310d62ca6724",
+     "kb": 202
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "ichikawa/2023-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      10,
+      11,
+      8,
+      13
+     ],
+     "pages": 43,
+     "pads": 1,
+     "starts": [
+      1,
+      11,
+      23,
+      31
+     ],
+     "t": "5d65db417c",
+     "sig": "5d65db417c6f76afe60edb67fe1b3f744f747d1e",
+     "kb": 4611
+    }
+   },
+   "2022-2": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-ichikawa",
+     "local": "../kakomon-booklet4-ichikawa",
+     "file": "2022-2_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      8,
+      14,
+      10,
+      8
+     ],
+     "pages": 40,
+     "pads": 0,
+     "starts": [
+      1,
+      9,
+      23,
+      33
+     ],
+     "t": "76a5a6c6fa",
+     "sig": "76a5a6c6fafde5ea6b55905996c0f0467cc42647",
+     "kb": 28171
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "ichikawa/2022-2_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      2,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 2,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "bc5764db44",
+     "sig": "bc5764db44d7a327fa342faa9c23768040a3f42a",
+     "kb": 210
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "ichikawa/2022-2_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      11,
+      14,
+      10,
+      15
+     ],
+     "pages": 51,
+     "pads": 1,
+     "starts": [
+      1,
+      13,
+      27,
+      37
+     ],
+     "t": "7e280664f5",
+     "sig": "7e280664f5d0a1488a0ae44f9c227d333ae2ea1c",
+     "kb": 3375
+    }
+   },
+   "2022-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-ichikawa",
+     "local": "../kakomon-booklet4-ichikawa",
+     "file": "2022-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      6,
+      14,
+      8,
+      8
+     ],
+     "pages": 36,
+     "pads": 0,
+     "starts": [
+      1,
+      7,
+      21,
+      29
+     ],
+     "t": "db59353f45",
+     "sig": "db59353f45ebeb9347edc484de9db8ea7e69f11f",
+     "kb": 21351
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "ichikawa/2022-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      2,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 2,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "68f869795b",
+     "sig": "68f869795b002c31c3fb23a03afaa29a519df6f2",
+     "kb": 216
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "ichikawa/2022-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      11,
+      14,
+      8,
+      15
+     ],
+     "pages": 49,
+     "pads": 1,
+     "starts": [
+      1,
+      13,
+      27,
+      35
+     ],
+     "t": "0d10072a8e",
+     "sig": "0d10072a8ee46860bfdafc11f17556b4ca22b417",
+     "kb": 4799
+    }
+   }
+  },
+  "toho": {
+   "2026-3": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-toho",
+     "local": "../kakomon-booklet4-toho",
+     "file": "2026-3_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      4,
+      10,
+      6,
+      6
+     ],
+     "pages": 26,
+     "pads": 0,
+     "starts": [
+      1,
+      5,
+      15,
+      21
+     ],
+     "t": "16f85c6ca9",
+     "sig": "16f85c6ca9f8b6b30cc0d54c12b805c16e27037c",
+     "kb": 19124
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "toho/2026-3_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "c6ff8685d6",
+     "sig": "c6ff8685d6a8218cb941e3dfce2b6aef9ea5f835",
+     "kb": 149
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "toho/2026-3_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      11,
+      9,
+      4,
+      14
+     ],
+     "pages": 40,
+     "pads": 2,
+     "starts": [
+      1,
+      13,
+      23,
+      27
+     ],
+     "t": "309d67dccf",
+     "sig": "309d67dccf6ba9ce294bb6279b6101884c1050a9",
+     "kb": 3631
+    }
+   },
+   "2026-2": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-toho",
+     "local": "../kakomon-booklet4-toho",
+     "file": "2026-2_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      4,
+      10,
+      10,
+      6
+     ],
+     "pages": 30,
+     "pads": 0,
+     "starts": [
+      1,
+      5,
+      15,
+      25
+     ],
+     "t": "9b96d9b92e",
+     "sig": "9b96d9b92e0ee0768295798d19ac805110896ac3",
+     "kb": 28225
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "toho/2026-2_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "91c8ab6467",
+     "sig": "91c8ab64672cc3dc4a5533b2f088620f462ab26b",
+     "kb": 154
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "toho/2026-2_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      10,
+      13,
+      8,
+      15
+     ],
+     "pages": 47,
+     "pads": 1,
+     "starts": [
+      1,
+      11,
+      25,
+      33
+     ],
+     "t": "951d9d69e9",
+     "sig": "951d9d69e9481a88514d6e79662a728d8b72e4d3",
+     "kb": 4033
+    }
+   },
+   "2026-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-toho",
+     "local": "../kakomon-booklet4-toho",
+     "file": "2026-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      4,
+      10,
+      4,
+      6
+     ],
+     "pages": 24,
+     "pads": 0,
+     "starts": [
+      1,
+      5,
+      15,
+      19
+     ],
+     "t": "199580953e",
+     "sig": "199580953e97ca7e199d44ad00c5a1c4cf016ccd",
+     "kb": 22757
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "toho/2026-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "8b0f2ec621",
+     "sig": "8b0f2ec6213715e859aa5f2ebe90075586856d0b",
+     "kb": 142
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "toho/2026-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      11,
+      9,
+      4,
+      19
+     ],
+     "pages": 45,
+     "pads": 2,
+     "starts": [
+      1,
+      13,
+      23,
+      27
+     ],
+     "t": "8d7c174f26",
+     "sig": "8d7c174f260fef8353831f68c15f62a461c82c3b",
+     "kb": 4477
+    }
+   },
+   "2025-3": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-toho",
+     "local": "../kakomon-booklet4-toho",
+     "file": "2025-3_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      4,
+      8,
+      6,
+      6
+     ],
+     "pages": 24,
+     "pads": 0,
+     "starts": [
+      1,
+      5,
+      13,
+      19
+     ],
+     "t": "148f7ef7e6",
+     "sig": "148f7ef7e691026a5aaf47a72f4fe095db938738",
+     "kb": 20808
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "toho/2025-3_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "844d6d0b6a",
+     "sig": "844d6d0b6a5c3ffd02e32b4eef54573d68092244",
+     "kb": 162
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "toho/2025-3_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      10,
+      10,
+      4,
+      13
+     ],
+     "pages": 37,
+     "pads": 0,
+     "starts": [
+      1,
+      11,
+      21,
+      25
+     ],
+     "t": "7db370b5d3",
+     "sig": "7db370b5d348404d232a845e59d8abfc7d0aef85",
+     "kb": 3722
+    }
+   },
+   "2025-2": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-toho",
+     "local": "../kakomon-booklet4-toho",
+     "file": "2025-2_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      4,
+      12,
+      8,
+      6
+     ],
+     "pages": 30,
+     "pads": 0,
+     "starts": [
+      1,
+      5,
+      17,
+      25
+     ],
+     "t": "804945255c",
+     "sig": "804945255c76b45849af5407adbcd071dba5ba24",
+     "kb": 27492
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "toho/2025-2_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "91466a4342",
+     "sig": "91466a4342fdb2bf05b9d29b60dda9e24f2cbec6",
+     "kb": 155
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "toho/2025-2_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      10,
+      12,
+      8,
+      16
+     ],
+     "pages": 46,
+     "pads": 0,
+     "starts": [
+      1,
+      11,
+      23,
+      31
+     ],
+     "t": "125be2c473",
+     "sig": "125be2c4737d1f2f9915278d7cbb44104f50b7db",
+     "kb": 3910
+    }
+   },
+   "2025-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-toho",
+     "local": "../kakomon-booklet4-toho",
+     "file": "2025-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      4,
+      8,
+      4,
+      6
+     ],
+     "pages": 22,
+     "pads": 0,
+     "starts": [
+      1,
+      5,
+      13,
+      17
+     ],
+     "t": "d655c42ed3",
+     "sig": "d655c42ed3b03293c9426b46bec5aee2d7c64fde",
+     "kb": 23486
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "toho/2025-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "9f8ccaeef2",
+     "sig": "9f8ccaeef217434df2165d8a70099af9185e17e2",
+     "kb": 147
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "toho/2025-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      10,
+      10,
+      4,
+      21
+     ],
+     "pages": 45,
+     "pads": 0,
+     "starts": [
+      1,
+      11,
+      21,
+      25
+     ],
+     "t": "59f48eaa4f",
+     "sig": "59f48eaa4f602cf7e448ea727c5a692ff1cfd86b",
+     "kb": 3067
+    }
+   },
+   "2024-3": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-toho",
+     "local": "../kakomon-booklet4-toho",
+     "file": "2024-3_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      4,
+      8,
+      4,
+      6
+     ],
+     "pages": 22,
+     "pads": 0,
+     "starts": [
+      1,
+      5,
+      13,
+      17
+     ],
+     "t": "4bf56c96b4",
+     "sig": "4bf56c96b47dbaead66a09cfb707c6da5c3956f8",
+     "kb": 17758
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "toho/2024-3_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "be306e0b22",
+     "sig": "be306e0b220bacb34b8a0775be598c1f67cb7179",
+     "kb": 156
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "toho/2024-3_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      10,
+      10,
+      5,
+      12
+     ],
+     "pages": 38,
+     "pads": 1,
+     "starts": [
+      1,
+      11,
+      21,
+      27
+     ],
+     "t": "2c8f68f320",
+     "sig": "2c8f68f32037e0ab7ae32d6d5842fd2e0adfdb67",
+     "kb": 3546
+    }
+   },
+   "2024-2": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-toho",
+     "local": "../kakomon-booklet4-toho",
+     "file": "2024-2_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      4,
+      12,
+      8,
+      6
+     ],
+     "pages": 30,
+     "pads": 0,
+     "starts": [
+      1,
+      5,
+      17,
+      25
+     ],
+     "t": "3da409ca24",
+     "sig": "3da409ca24d1ba3150882ce07838c8c79168141a",
+     "kb": 30192
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "toho/2024-2_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "3fefafb58d",
+     "sig": "3fefafb58d1b72088d36f132d925705b3c382924",
+     "kb": 155
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "toho/2024-2_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      9,
+      12,
+      9,
+      18
+     ],
+     "pages": 50,
+     "pads": 2,
+     "starts": [
+      1,
+      11,
+      23,
+      33
+     ],
+     "t": "a4382951f4",
+     "sig": "a4382951f43959af17be724fecc4cff738765e8e",
+     "kb": 4144
+    }
+   },
+   "2024-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-toho",
+     "local": "../kakomon-booklet4-toho",
+     "file": "2024-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      4,
+      10,
+      4,
+      6
+     ],
+     "pages": 24,
+     "pads": 0,
+     "starts": [
+      1,
+      5,
+      15,
+      19
+     ],
+     "t": "215ed5e0ee",
+     "sig": "215ed5e0eeaedef89b529590686b1b521e04e55d",
+     "kb": 23834
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "toho/2024-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "c77e045069",
+     "sig": "c77e045069cab195ca5c158d8234bee1d20bfb1b",
+     "kb": 148
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "toho/2024-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      9,
+      9,
+      4,
+      20
+     ],
+     "pages": 44,
+     "pads": 2,
+     "starts": [
+      1,
+      11,
+      21,
+      25
+     ],
+     "t": "85d2dc6a2f",
+     "sig": "85d2dc6a2f87e8e7ee5d23dd3e25807369e5e279",
+     "kb": 4378
+    }
+   },
+   "2023-3": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-toho",
+     "local": "../kakomon-booklet4-toho",
+     "file": "2023-3_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      4,
+      10,
+      6,
+      6
+     ],
+     "pages": 26,
+     "pads": 0,
+     "starts": [
+      1,
+      5,
+      15,
+      21
+     ],
+     "t": "a34f3cf69f",
+     "sig": "a34f3cf69fe99f0d7124e7d70fa0122e934a59df",
+     "kb": 22269
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "toho/2023-3_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "6f7b311f72",
+     "sig": "6f7b311f728c17bfa0decf33d3e956eb2a2d2678",
+     "kb": 148
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "toho/2023-3_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      10,
+      10,
+      4,
+      15
+     ],
+     "pages": 39,
+     "pads": 0,
+     "starts": [
+      1,
+      11,
+      21,
+      25
+     ],
+     "t": "84172d1358",
+     "sig": "84172d1358ffc80f037389c582bd772f14f9f7df",
+     "kb": 3682
+    }
+   },
+   "2023-2": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-toho",
+     "local": "../kakomon-booklet4-toho",
+     "file": "2023-2_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      4,
+      12,
+      8,
+      6
+     ],
+     "pages": 30,
+     "pads": 0,
+     "starts": [
+      1,
+      5,
+      17,
+      25
+     ],
+     "t": "ca78221fc9",
+     "sig": "ca78221fc9d8ec6fd3f574f09740271ab71ce07d",
+     "kb": 34588
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "toho/2023-2_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "89e66ead96",
+     "sig": "89e66ead964bcf5706a64c1b033a35dbb3a1a161",
+     "kb": 150
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "toho/2023-2_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      10,
+      11,
+      8,
+      16
+     ],
+     "pages": 46,
+     "pads": 1,
+     "starts": [
+      1,
+      11,
+      23,
+      31
+     ],
+     "t": "d86942505b",
+     "sig": "d86942505b5e5eed880170eeb0e5b00363a2901d",
+     "kb": 4137
+    }
+   },
+   "2023-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-toho",
+     "local": "../kakomon-booklet4-toho",
+     "file": "2023-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      4,
+      8,
+      4,
+      6
+     ],
+     "pages": 22,
+     "pads": 0,
+     "starts": [
+      1,
+      5,
+      13,
+      17
+     ],
+     "t": "5d02f7a928",
+     "sig": "5d02f7a928ec07eb6570f6e6487f456315f443f9",
+     "kb": 19590
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "toho/2023-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "5a15fb8b8f",
+     "sig": "5a15fb8b8f1085178cdec3771963d2c31a7606dd",
+     "kb": 147
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "toho/2023-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      10,
+      8,
+      4,
+      15
+     ],
+     "pages": 37,
+     "pads": 0,
+     "starts": [
+      1,
+      11,
+      19,
+      23
+     ],
+     "t": "d1b37e778b",
+     "sig": "d1b37e778b6748e0cd33b3c517b16dc34c101d08",
+     "kb": 3589
+    }
+   }
+  },
+  "sakae": {
+   "2026-3": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-sakae",
+     "local": "../kakomon-booklet4-sakae",
+     "file": "2026-3_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      6,
+      10,
+      10,
+      6
+     ],
+     "pages": 32,
+     "pads": 0,
+     "starts": [
+      1,
+      7,
+      17,
+      27
+     ],
+     "t": "38cb85c943",
+     "sig": "38cb85c94345d130e07412b755e884b719939380",
+     "kb": 26292
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sakae/2026-3_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      2
+     ],
+     "pages": 8,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "1cbb606d2a",
+     "sig": "1cbb606d2a6be2e48573a44323d5750f61145463",
+     "kb": 201
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sakae/2026-3_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      12,
+      11,
+      10,
+      18
+     ],
+     "pages": 52,
+     "pads": 1,
+     "starts": [
+      1,
+      13,
+      25,
+      35
+     ],
+     "t": "d278f5666d",
+     "sig": "d278f5666dd31d37aa8594fd33cad10c76973b14",
+     "kb": 4222
+    }
+   },
+   "2026-2": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-sakae",
+     "local": "../kakomon-booklet4-sakae",
+     "file": "2026-2_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      6,
+      8,
+      12,
+      8
+     ],
+     "pages": 34,
+     "pads": 0,
+     "starts": [
+      1,
+      7,
+      15,
+      27
+     ],
+     "t": "109c953725",
+     "sig": "109c95372500c3d7cc43ecea3e8d8211477671ad",
+     "kb": 28123
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sakae/2026-2_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "8ab83c45f2",
+     "sig": "8ab83c45f2433c9490cb600b992c7bc107a60cf4",
+     "kb": 180
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sakae/2026-2_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      11,
+      11,
+      11,
+      16
+     ],
+     "pages": 52,
+     "pads": 3,
+     "starts": [
+      1,
+      13,
+      25,
+      37
+     ],
+     "t": "90d5e206a1",
+     "sig": "90d5e206a10ba089cf158d452f431cef25bac11b",
+     "kb": 4107
+    }
+   },
+   "2026-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-sakae",
+     "local": "../kakomon-booklet4-sakae",
+     "file": "2026-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      6,
+      8,
+      10,
+      8
+     ],
+     "pages": 32,
+     "pads": 0,
+     "starts": [
+      1,
+      7,
+      15,
+      25
+     ],
+     "t": "4ba5d0cfab",
+     "sig": "4ba5d0cfababfcdd5b8351b7bfe22bcdbc80aaf7",
+     "kb": 24877
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sakae/2026-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      2
+     ],
+     "pages": 8,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "8b63f9431d",
+     "sig": "8b63f9431dc3d52767a05931812dae5240d37ca9",
+     "kb": 186
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sakae/2026-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      13,
+      10,
+      11,
+      23
+     ],
+     "pages": 59,
+     "pads": 2,
+     "starts": [
+      1,
+      15,
+      25,
+      37
+     ],
+     "t": "8eb4b82253",
+     "sig": "8eb4b82253876bfe983a14ea82df5caf52855bf9",
+     "kb": 5239
+    }
+   },
+   "2025-3": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-sakae",
+     "local": "../kakomon-booklet4-sakae",
+     "file": "2025-3_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      6,
+      8,
+      8,
+      8
+     ],
+     "pages": 30,
+     "pads": 0,
+     "starts": [
+      1,
+      7,
+      15,
+      23
+     ],
+     "t": "65f3ae2bb8",
+     "sig": "65f3ae2bb8cc2008ca94e807ac65d3406e127238",
+     "kb": 23430
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sakae/2025-3_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "3738d376b8",
+     "sig": "3738d376b819131ebd2a9dfef7b01b12731cca2b",
+     "kb": 189
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sakae/2025-3_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      13,
+      11,
+      10,
+      22
+     ],
+     "pages": 58,
+     "pads": 2,
+     "starts": [
+      1,
+      15,
+      27,
+      37
+     ],
+     "t": "1945562b1a",
+     "sig": "1945562b1aae6fd4899bce3b90e3eb599a909e49",
+     "kb": 4379
+    }
+   },
+   "2025-2": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-sakae",
+     "local": "../kakomon-booklet4-sakae",
+     "file": "2025-2_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      6,
+      6,
+      12,
+      8
+     ],
+     "pages": 32,
+     "pads": 0,
+     "starts": [
+      1,
+      7,
+      13,
+      25
+     ],
+     "t": "7414364830",
+     "sig": "741436483087a8743fae16b251db444a5d123f99",
+     "kb": 23301
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sakae/2025-2_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "1d409d62dc",
+     "sig": "1d409d62dcbd08c3538ff893a2b45cf59e2480ef",
+     "kb": 193
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sakae/2025-2_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      11,
+      10,
+      11,
+      21
+     ],
+     "pages": 55,
+     "pads": 2,
+     "starts": [
+      1,
+      13,
+      23,
+      35
+     ],
+     "t": "5883a1fc88",
+     "sig": "5883a1fc88ba921e550917f9573c464467c50593",
+     "kb": 4302
+    }
+   },
+   "2025-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-sakae",
+     "local": "../kakomon-booklet4-sakae",
+     "file": "2025-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      6,
+      8,
+      10,
+      8
+     ],
+     "pages": 32,
+     "pads": 0,
+     "starts": [
+      1,
+      7,
+      15,
+      25
+     ],
+     "t": "942b5121e4",
+     "sig": "942b5121e48fdb70a55a1033faaf4d1806784d77",
+     "kb": 23554
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sakae/2025-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      2
+     ],
+     "pages": 8,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "a2e2d7de84",
+     "sig": "a2e2d7de848afb995fcb1996181863af4e11836d",
+     "kb": 190
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sakae/2025-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      11,
+      10,
+      10,
+      23
+     ],
+     "pages": 55,
+     "pads": 1,
+     "starts": [
+      1,
+      13,
+      23,
+      33
+     ],
+     "t": "d96406b284",
+     "sig": "d96406b2841932c94cb8fc03e526e7b5a8d561ec",
+     "kb": 5100
+    }
+   },
+   "2024-3": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-sakae",
+     "local": "../kakomon-booklet4-sakae",
+     "file": "2024-3_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      6,
+      6,
+      8,
+      8
+     ],
+     "pages": 28,
+     "pads": 0,
+     "starts": [
+      1,
+      7,
+      13,
+      21
+     ],
+     "t": "095570c60e",
+     "sig": "095570c60e20374f08772db120d927d80e168126",
+     "kb": 22108
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sakae/2024-3_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "e245b45779",
+     "sig": "e245b457796f3dc23842720730fe23c8f8e58461",
+     "kb": 184
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sakae/2024-3_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      13,
+      11,
+      10,
+      19
+     ],
+     "pages": 55,
+     "pads": 2,
+     "starts": [
+      1,
+      15,
+      27,
+      37
+     ],
+     "t": "37808c3abf",
+     "sig": "37808c3abfd2ef33063ea6f4003102a961670330",
+     "kb": 4196
+    }
+   },
+   "2024-2": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-sakae",
+     "local": "../kakomon-booklet4-sakae",
+     "file": "2024-2_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      6,
+      6,
+      10,
+      8
+     ],
+     "pages": 30,
+     "pads": 0,
+     "starts": [
+      1,
+      7,
+      13,
+      23
+     ],
+     "t": "4e05082c42",
+     "sig": "4e05082c423858c3cb116bceb0cd9722c3d38184",
+     "kb": 23649
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sakae/2024-2_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "235013cdc9",
+     "sig": "235013cdc905f05ae2f9d8622d2a38f8ac729f80",
+     "kb": 186
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sakae/2024-2_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      12,
+      10,
+      10,
+      19
+     ],
+     "pages": 51,
+     "pads": 0,
+     "starts": [
+      1,
+      13,
+      23,
+      33
+     ],
+     "t": "45fe999e17",
+     "sig": "45fe999e17064cf599c6023a526fadbed7b1bccb",
+     "kb": 4242
+    }
+   },
+   "2024-1": {
+    "a3": {
+     "base": "https://komaguchi-wq.github.io/kakomon-booklet4-sakae",
+     "local": "../kakomon-booklet4-sakae",
+     "file": "2024-1_a3.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      6,
+      8,
+      10,
+      8
+     ],
+     "pages": 32,
+     "pads": 0,
+     "starts": [
+      1,
+      7,
+      15,
+      25
+     ],
+     "t": "6c07c3d47b",
+     "sig": "6c07c3d47b7136d530b590b5ff4edd78504e1009",
+     "kb": 24464
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sakae/2024-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "7882d716c5",
+     "sig": "7882d716c536ebc376ffe2284a96d88e5c89f297",
+     "kb": 191
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "sakae/2024-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      12,
+      10,
+      10,
+      22
+     ],
+     "pages": 54,
+     "pads": 0,
+     "starts": [
+      1,
+      13,
+      23,
+      33
+     ],
+     "t": "78ca1e4a5f",
+     "sig": "78ca1e4a5f853403184bd8a3830ca388ad551957",
+     "kb": 3741
+    }
+   }
+  },
+  "moshi": {
+   "2026-09-23_so-keiochu-1": {
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "moshi/2026-09-23_so-keiochu-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "98efe46a64",
+     "sig": "98efe46a64faa8d83b15716aa660918edc0e5bf1",
+     "kb": 128
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "moshi/2026-09-23_so-keiochu-1_kaisetsu.pdf",
+     "subs": [
+      "shakai",
+      "kokugo"
+     ],
+     "per": [
+      13,
+      15
+     ],
+     "pages": 29,
+     "pads": 1,
+     "starts": [
+      1,
+      15
+     ],
+     "t": "86a38e0938",
+     "sig": "86a38e0938c307b18ee34d07ab07e2fac77aafe1",
+     "kb": 1817
+    }
+   },
+   "2026-09-27_so-shibushibu-1": {
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "moshi/2026-09-27_so-shibushibu-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "b95b4d578e",
+     "sig": "b95b4d578eeb4fede9fc9d96ff3331b84353dc4b",
+     "kb": 196
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "moshi/2026-09-27_so-shibushibu-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      14,
+      14,
+      11,
+      12
+     ],
+     "pages": 52,
+     "pads": 1,
+     "starts": [
+      1,
+      15,
+      29,
+      41
+     ],
+     "t": "9d48e3ce1c",
+     "sig": "9d48e3ce1c17512bc3fcd5b5e8ec3ddd05ed51dd",
+     "kb": 4385
+    }
+   },
+   "2026-09-27_gohan-1": {
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "moshi/2026-09-27_gohan-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "46a42e00f2",
+     "sig": "46a42e00f273ee05e8ef0f80035ed160fdcedd79",
+     "kb": 256
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "moshi/2026-09-27_gohan-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      21,
+      21,
+      24,
+      13
+     ],
+     "pages": 81,
+     "pads": 2,
+     "starts": [
+      1,
+      23,
+      45,
+      69
+     ],
+     "t": "b221c89a29",
+     "sig": "b221c89a29b53ba77e8fc08c8e76be878bdc5964",
+     "kb": 5399
+    }
+   },
+   "2026-10-12_so-keiosfc-1": {
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "moshi/2026-10-12_so-keiosfc-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "7110004870",
+     "sig": "7110004870b902e74642cb8adb559706641e2b8a",
+     "kb": 195
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "moshi/2026-10-12_so-keiosfc-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      12,
+      16,
+      14,
+      22
+     ],
+     "pages": 64,
+     "pads": 0,
+     "starts": [
+      1,
+      13,
+      29,
+      43
+     ],
+     "t": "33ce62fbb7",
+     "sig": "33ce62fbb78d20793049e0c1e73a8df920273702",
+     "kb": 4694
+    }
+   },
+   "2026-10-13_monthly-10": {
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "moshi/2026-10-13_monthly-10_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      2
+     ],
+     "pages": 8,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "470f5270b1",
+     "sig": "470f5270b1892e1c40f40fbdf013b9da58e58159",
+     "kb": 216
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "moshi/2026-10-13_monthly-10_kaisetsu.pdf",
+     "subs": [
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      15,
+      18,
+      21
+     ],
+     "pages": 55,
+     "pads": 1,
+     "starts": [
+      1,
+      17,
+      35
+     ],
+     "t": "9f207b6b2f",
+     "sig": "9f207b6b2f8ccd96b4aeb585d7372a06b743b27b",
+     "kb": 2836
+    }
+   },
+   "2026-10-18_gohan-2": {
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "moshi/2026-10-18_gohan-2_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      17,
+      20,
+      24,
+      19
+     ],
+     "pages": 81,
+     "pads": 1,
+     "starts": [
+      1,
+      19,
+      39,
+      63
+     ],
+     "t": "905073b242",
+     "sig": "905073b242ca392e80011bf189af6abc2e8a62ac",
+     "kb": 5527
+    },
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "moshi/2026-10-18_gohan-2_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      2,
+      2,
+      1
+     ],
+     "pages": 7,
+     "pads": 1,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "e17a35de01",
+     "sig": "e17a35de010d2df07ca0aa0928b869a6ea14bb7e",
+     "kb": 261
+    }
+   },
+   "2026-11-03_so-shibumaku-1": {
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "moshi/2026-11-03_so-shibumaku-1_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      2,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 2,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "c00623d71f",
+     "sig": "c00623d71f70b00a0699bfea79fe84a9a2e60317",
+     "kb": 211
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "moshi/2026-11-03_so-shibumaku-1_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      13,
+      13,
+      17,
+      13
+     ],
+     "pages": 59,
+     "pads": 3,
+     "starts": [
+      1,
+      15,
+      29,
+      47
+     ],
+     "t": "4b8f224d8c",
+     "sig": "4b8f224d8c035d2ce471310c6cab10c5d734fdbc",
+     "kb": 3038
+    }
+   },
+   "2026-11-08_gohan-3": {
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "moshi/2026-11-08_gohan-3_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "pages": 7,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "8abb25b959",
+     "sig": "8abb25b959d9b5466a5d23e8329badffe3743e41",
+     "kb": 226
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "moshi/2026-11-08_gohan-3_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      17,
+      21,
+      17,
+      19
+     ],
+     "pages": 77,
+     "pads": 3,
+     "starts": [
+      1,
+      19,
+      41,
+      59
+     ],
+     "t": "063e784dc5",
+     "sig": "063e784dc5b7ba705c2d6e3c039bf672f9271146",
+     "kb": 4095
+    }
+   },
+   "2026-12-01_monthly-12": {
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "moshi/2026-12-01_monthly-12_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      1,
+      1,
+      2
+     ],
+     "pages": 8,
+     "pads": 3,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "9a6632c356",
+     "sig": "9a6632c3564e22576d3a7307a150320d9641d476",
+     "kb": 213
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "moshi/2026-12-01_monthly-12_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      20,
+      17,
+      20,
+      27
+     ],
+     "pages": 85,
+     "pads": 1,
+     "starts": [
+      1,
+      21,
+      39,
+      59
+     ],
+     "t": "d57c219a44",
+     "sig": "d57c219a44d8c25651748d5b5f34c02ef5bc7966",
+     "kb": 5713
+    }
+   },
+   "2026-12-06_gohan-4": {
+    "kaito": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "moshi/2026-12-06_gohan-4_kaito.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      1,
+      2,
+      2,
+      1
+     ],
+     "pages": 7,
+     "pads": 1,
+     "starts": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "t": "91fc2e67bb",
+     "sig": "91fc2e67bb3cec66a2bbcc44e8c998145f3579b7",
+     "kb": 231
+    },
+    "kaisetsu": {
+     "base": "https://komaguchi-wq.github.io/kakomon-matome",
+     "local": "../kakomon-matome",
+     "file": "moshi/2026-12-06_gohan-4_kaisetsu.pdf",
+     "subs": [
+      "sansu",
+      "shakai",
+      "rika",
+      "kokugo"
+     ],
+     "per": [
+      18,
+      21,
+      29,
+      30
+     ],
+     "pages": 100,
+     "pads": 2,
+     "starts": [
+      1,
+      19,
+      41,
+      71
+     ],
+     "t": "d73f5809ae",
+     "sig": "d73f5809aea70edc48d9bbed84d4cbb83ff8a3a2",
+     "kb": 6377
+    }
+   }
+  }
+ },
+ "updated": "2026-12-24 20:36"
+}
