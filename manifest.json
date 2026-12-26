@@ -2137,9 +2137,9 @@
       35,
       53
      ],
-     "t": "741ff27958",
-     "sig": "741ff27958a30171cecfe6c6052b9a76a8a081b0",
-     "kb": 15895
+     "t": "c1d783fb3c",
+     "sig": "c1d783fb3ca30aae99f7ff1fa465037886dff94b",
+     "kb": 15897
     },
     "sheet": {
      "base": "https://komaguchi-wq.github.io/kakomon-matome-sheet",
@@ -2251,8 +2251,8 @@
       41,
       57
      ],
-     "t": "181e5531d6",
-     "sig": "181e5531d653028d4293cf9f1b58f29164605c6c",
+     "t": "d26ff5bc84",
+     "sig": "d26ff5bc84bfb4882d57879b3acb240235d6f43b",
      "kb": 17557
     },
     "sheet": {
@@ -5468,9 +5468,9 @@
       33,
       51
      ],
-     "t": "77a4b47ac6",
-     "sig": "77a4b47ac60f90ac975cfe825cc53d9b3144f469",
-     "kb": 16261
+     "t": "09bc904680",
+     "sig": "09bc904680cdc0ae70081c1462e7e9145a1d0cb7",
+     "kb": 16253
     },
     "sheet": {
      "base": "https://komaguchi-wq.github.io/kakomon-matome-sheet",
@@ -8070,9 +8070,9 @@
       37,
       57
      ],
-     "t": "748e2023fd",
-     "sig": "748e2023fdf786a436c5dfcc15322261d4aff683",
-     "kb": 17539
+     "t": "37d19a9b69",
+     "sig": "37d19a9b6941b4cf0f50ed03a8165104d9f1698c",
+     "kb": 17541
     },
     "sheet": {
      "base": "https://komaguchi-wq.github.io/kakomon-matome-sheet",
@@ -8298,8 +8298,8 @@
       33,
       51
      ],
-     "t": "32c95ac95b",
-     "sig": "32c95ac95ba2d9e4fc2c17b91331b74a564d737b",
+     "t": "3b573f13dd",
+     "sig": "3b573f13dd70dae9e22a52bea47a2e4f9c997031",
      "kb": 15092
     },
     "sheet": {
@@ -13238,5 +13238,5 @@
    }
   }
  },
- "updated": "2026-12-27 08:04"
+ "updated": "2026-12-27 08:05"
 }
