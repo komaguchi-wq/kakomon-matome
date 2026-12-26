@@ -756,20 +756,20 @@
      "per": [
       13,
       14,
-      10,
+      18,
       13
      ],
-     "pages": 51,
+     "pages": 59,
      "pads": 1,
      "starts": [
       1,
       15,
       29,
-      39
+      47
      ],
-     "t": "f27bda2ea2",
-     "sig": "f27bda2ea270c00e7f542352c61a30d37ac94fc9",
-     "kb": 3473
+     "t": "e5a935736d",
+     "sig": "e5a935736d105c2ce83c830707ae341990a023db",
+     "kb": 10257
     },
     "sheet": {
      "base": "https://komaguchi-wq.github.io/kakomon-matome-sheet",
@@ -2695,21 +2695,21 @@
      ],
      "per": [
       12,
-      17,
-      9,
+      29,
+      16,
       17
      ],
-     "pages": 57,
-     "pads": 2,
+     "pages": 75,
+     "pads": 1,
      "starts": [
       1,
       13,
-      31,
-      41
+      43,
+      59
      ],
-     "t": "a91949ff1b",
-     "sig": "a91949ff1b4dc23a9f3f9f943782345cdda3b629",
-     "kb": 3663
+     "t": "e1e01c46e3",
+     "sig": "e1e01c46e32e41ca5c67604007be5ee6c0798fc1",
+     "kb": 18708
     },
     "sheet": {
      "base": "https://komaguchi-wq.github.io/kakomon-matome-sheet",
@@ -6836,9 +6836,9 @@
       25,
       35
      ],
-     "t": "59019be686",
-     "sig": "59019be686fd7c1c92fe15209a169daeee1fb69c",
-     "kb": 4918
+     "t": "524739a633",
+     "sig": "524739a633157da83942150a1bbd3834df34e782",
+     "kb": 5412
     },
     "sheet": {
      "base": "https://komaguchi-wq.github.io/kakomon-matome-sheet",
@@ -8513,22 +8513,22 @@
       "kokugo"
      ],
      "per": [
-      12,
-      10,
-      12,
+      11,
+      20,
+      20,
       14
      ],
-     "pages": 48,
-     "pads": 0,
+     "pages": 66,
+     "pads": 1,
      "starts": [
       1,
       13,
-      23,
-      35
+      33,
+      53
      ],
-     "t": "68f1371564",
-     "sig": "68f1371564d25cbeef8e0ff634dbb745565a7772",
-     "kb": 3445
+     "t": "727bc3b18b",
+     "sig": "727bc3b18bd267db658fbef0e3d37b293c341905",
+     "kb": 17047
     },
     "sheet": {
      "base": "https://komaguchi-wq.github.io/kakomon-matome-sheet",
@@ -13238,5 +13238,5 @@
    }
   }
  },
- "updated": "2026-12-27 01:39"
+ "updated": "2026-12-27 01:47"
 }
