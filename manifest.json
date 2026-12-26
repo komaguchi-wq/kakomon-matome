@@ -526,22 +526,22 @@
       "kokugo"
      ],
      "per": [
-      8,
+      12,
       15,
       8,
       14
      ],
-     "pages": 46,
+     "pages": 50,
      "pads": 1,
      "starts": [
       1,
-      9,
-      25,
-      33
+      13,
+      29,
+      37
      ],
-     "t": "9566ecb7ed",
-     "sig": "9566ecb7ed1447362cec9fc5d1555db8664b553b",
-     "kb": 4931
+     "t": "1942764409",
+     "sig": "1942764409d7ec9c861b9150bbb072c9d458821b",
+     "kb": 5489
     },
     "sheet": {
      "base": "https://komaguchi-wq.github.io/kakomon-matome-sheet",
@@ -8286,21 +8286,21 @@
      ],
      "per": [
       12,
-      11,
-      10,
+      20,
+      18,
       13
      ],
-     "pages": 47,
-     "pads": 1,
+     "pages": 63,
+     "pads": 0,
      "starts": [
       1,
       13,
-      25,
-      35
+      33,
+      51
      ],
-     "t": "d5603bb3dd",
-     "sig": "d5603bb3ddc70b3026adff9229fc7a271d63b403",
-     "kb": 4968
+     "t": "32c95ac95b",
+     "sig": "32c95ac95ba2d9e4fc2c17b91331b74a564d737b",
+     "kb": 15092
     },
     "sheet": {
      "base": "https://komaguchi-wq.github.io/kakomon-matome-sheet",
@@ -13238,5 +13238,5 @@
    }
   }
  },
- "updated": "2026-12-27 01:09"
+ "updated": "2026-12-27 01:12"
 }
