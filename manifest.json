@@ -5754,9 +5754,9 @@
       19,
       29
      ],
-     "t": "b60551f675",
-     "sig": "b60551f67546e35babb7583bc2cc81bd2f8bc774",
-     "kb": 35347
+     "t": "7a8822a864",
+     "sig": "7a8822a8647b8d2752226e4af75d52f16558e443",
+     "kb": 40278
     },
     "kaito": {
      "base": "https://komaguchi-wq.github.io/kakomon-matome",
@@ -13238,5 +13238,5 @@
    }
   }
  },
- "updated": "2026-12-26 20:23"
+ "updated": "2026-12-26 20:58"
 }
