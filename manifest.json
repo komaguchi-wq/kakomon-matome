@@ -197,9 +197,9 @@
       43,
       61
      ],
-     "t": "fac4b204b1",
-     "sig": "fac4b204b117412c7b7a0b72537907bbb57cedd1",
-     "kb": 19128
+     "t": "0eb50a5cf0",
+     "sig": "0eb50a5cf0ffbc2fbdb6bfe50b0f5a5aab9536eb",
+     "kb": 19137
     },
     "sheet": {
      "base": "https://komaguchi-wq.github.io/kakomon-matome-sheet",
@@ -425,8 +425,8 @@
       39,
       57
      ],
-     "t": "7dab3a34dc",
-     "sig": "7dab3a34dc46ea0858ed30025121da7858ffd3f5",
+     "t": "072d8ce239",
+     "sig": "072d8ce239844993ab5f352e4308e23e5157f547",
      "kb": 18104
     },
     "sheet": {
@@ -5468,8 +5468,8 @@
       33,
       51
      ],
-     "t": "09bc904680",
-     "sig": "09bc904680cdc0ae70081c1462e7e9145a1d0cb7",
+     "t": "5a9f1cb719",
+     "sig": "5a9f1cb7191e806760f766fd9cdba82f1b7b0bfa",
      "kb": 16253
     },
     "sheet": {
@@ -13238,5 +13238,5 @@
    }
   }
  },
- "updated": "2026-12-27 08:05"
+ "updated": "2026-12-27 08:06"
 }
