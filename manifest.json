@@ -3037,21 +3037,21 @@
      ],
      "per": [
       14,
-      14,
+      25,
       16,
       18
      ],
-     "pages": 62,
-     "pads": 0,
+     "pages": 74,
+     "pads": 1,
      "starts": [
       1,
       15,
-      29,
-      45
+      41,
+      57
      ],
-     "t": "0bc1a95f4c",
-     "sig": "0bc1a95f4cdefd810c4df37fc90aca71f18ff170",
-     "kb": 9250
+     "t": "5e6a72de88",
+     "sig": "5e6a72de88faf2866ba91ffd619340779772947c",
+     "kb": 17761
     },
     "sheet": {
      "base": "https://komaguchi-wq.github.io/kakomon-matome-sheet",
@@ -13238,5 +13238,5 @@
    }
   }
  },
- "updated": "2026-12-27 02:17"
+ "updated": "2026-12-27 02:20"
 }
