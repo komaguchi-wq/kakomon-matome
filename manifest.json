@@ -10982,9 +10982,9 @@
       15,
       25
      ],
-     "t": "942b5121e4",
-     "sig": "942b5121e48fdb70a55a1033faaf4d1806784d77",
-     "kb": 23554
+     "t": "a1e6caf032",
+     "sig": "a1e6caf03201cb25b4c2516649f94e4bb886e0f6",
+     "kb": 23944
     },
     "kaito": {
      "base": "https://komaguchi-wq.github.io/kakomon-matome",
@@ -13238,5 +13238,5 @@
    }
   }
  },
- "updated": "2027-01-01 21:27"
+ "updated": "2027-01-02 05:45"
 }
