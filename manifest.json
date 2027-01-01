@@ -387,9 +387,9 @@
       1,
       2,
       1,
-      1
+      2
      ],
-     "pages": 7,
+     "pages": 8,
      "pads": 2,
      "starts": [
       1,
@@ -397,9 +397,9 @@
       5,
       7
      ],
-     "t": "b01769fb26",
-     "sig": "b01769fb26db3c06f8ce9afa4249b6f695cdabc9",
-     "kb": 212
+     "t": "76d283009c",
+     "sig": "76d283009cbb6072805d6eb1e08a4aa07368bc47",
+     "kb": 228
     },
     "kaisetsu": {
      "base": "https://komaguchi-wq.github.io/kakomon-matome",
@@ -425,9 +425,9 @@
       39,
       57
      ],
-     "t": "480045839a",
-     "sig": "480045839aff8c5b767844675fe94495c77bbc39",
-     "kb": 18137
+     "t": "6c5de86a35",
+     "sig": "6c5de86a350bd247ffcbfa9874557a0af0c7518f",
+     "kb": 18152
     },
     "sheet": {
      "base": "https://komaguchi-wq.github.io/kakomon-matome-sheet",
@@ -13238,5 +13238,5 @@
    }
   }
  },
- "updated": "2027-01-01 19:36"
+ "updated": "2027-01-01 19:49"
 }
